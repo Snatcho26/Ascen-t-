@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ASCEN-T — Homepage Design Concepts | Snatcho Labs</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --white: #ffffff;
+      --mist: #f4f7f8;
+      --border: #d8e2e5;
+      --ink: #0e2f38;
+      --ink-muted: #425c64;
+      --deep-teal: #17808c;
+      --green: #3e9e3a;
+      --amber: #c9780b;
+      --gold: #f0b323;
+      --lime: #8dc63f;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--white);
+      color: var(--ink);
+      font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      line-height: 1.6;
+    }
+
+    .page {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .accent-bar {
+      height: 4px;
+      background: linear-gradient(90deg, var(--ink) 0%, var(--ink) 68%, var(--deep-teal) 68%, var(--deep-teal) 82%, var(--green) 82%, var(--green) 92%, var(--amber) 92%);
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+
+    header {
+      padding: 36px 0 28px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .brand img {
+      height: 44px;
+      width: auto;
+      mix-blend-mode: multiply;
+      display: block;
+    }
+
+    .brand-divider {
+      width: 1px;
+      height: 28px;
+      background: var(--border);
+    }
+
+    .brand-meta {
+      font-size: 0.875rem;
+      color: var(--ink-muted);
+    }
+
+    .studio-tag {
+      font-size: 0.8125rem;
+      color: var(--ink-muted);
+      border: 1px solid var(--border);
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--mist);
+    }
+
+    main {
+      flex: 1;
+      padding: 64px 0 80px;
+    }
+
+    .intro {
+      max-width: 680px;
+      margin-bottom: 56px;
+    }
+
+    .intro h1 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: clamp(2rem, 3.6vw, 2.75rem);
+      font-weight: 600;
+      letter-spacing: -0.025em;
+      line-height: 1.15;
+      margin: 0 0 18px;
+      color: var(--ink);
+    }
+
+    .intro p {
+      font-size: 1.0625rem;
+      color: var(--ink-muted);
+      margin: 0;
+    }
+
+    .concepts {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 32px;
+    }
+
+    .concept-card {
+      display: flex;
+      flex-direction: column;
+      border: 1px solid var(--border);
+      background: var(--white);
+      transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .concept-card:hover,
+    .concept-card:focus-visible {
+      border-color: var(--ink);
+      transform: translateY(-3px);
+      box-shadow: 0 18px 40px rgba(14, 47, 56, 0.08);
+      outline: none;
+    }
+
+    .preview {
+      height: 230px;
+      position: relative;
+      overflow: hidden;
+      border-bottom: 1px solid var(--border);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .preview-a {
+      background: var(--white);
+    }
+
+    .preview-a .mini-line {
+      height: 1px;
+      background: var(--ink);
+      opacity: 0.2;
+      margin: 10px 0;
+    }
+
+    .preview-a .mini-title {
+      font-family: 'Newsreader', serif;
+      font-size: 1.75rem;
+      line-height: 1.15;
+      color: var(--ink);
+      max-width: 78%;
+    }
+
+    .preview-a .mini-row {
+      display: flex;
+      gap: 18px;
+      font-size: 0.72rem;
+      color: var(--ink-muted);
+      border-top: 1px solid var(--border);
+      padding-top: 10px;
+    }
+
+    .preview-a .mini-prism {
+      position: absolute;
+      right: 20px;
+      top: 22px;
+      width: 112px;
+      height: 112px;
+      opacity: 0.9;
+    }
+
+    .preview-b {
+      background: var(--mist);
+      padding: 0;
+      display: grid;
+      grid-template-columns: 76px 1fr;
+    }
+
+    .preview-b-rail {
+      background: var(--ink);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 18px 14px;
+    }
+
+    .preview-b-rail span {
+      display: block;
+      width: 100%;
+      height: 3px;
+      background: rgba(255, 255, 255, 0.25);
+      margin-bottom: 6px;
+    }
+
+    .preview-b-rail .dots {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .preview-b-rail .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 1px;
+    }
+
+    .preview-b-body {
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      background: var(--white);
+    }
+
+    .preview-b-title {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.4rem;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      line-height: 1.18;
+      color: var(--ink);
+      max-width: 72%;
+    }
+
+    .preview-b-tabs {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .preview-b-tabs span {
+      font-size: 0.7rem;
+      font-weight: 500;
+      padding: 4px 10px;
+      border: 1px solid var(--border);
+      color: var(--ink-muted);
+    }
+
+    .preview-b-tabs span:first-child {
+      background: var(--ink);
+      color: var(--white);
+      border-color: var(--ink);
+    }
+
+    .preview-b .mini-prism {
+      position: absolute;
+      right: 18px;
+      top: 20px;
+      width: 106px;
+      height: 106px;
+    }
+
+    .card-body {
+      padding: 28px 30px 30px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .concept-name {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .concept-name h2 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.35rem;
+      font-weight: 600;
+      margin: 0;
+      color: var(--ink);
+    }
+
+    .concept-label {
+      font-size: 0.8125rem;
+      color: var(--deep-teal);
+      font-weight: 500;
+      white-space: nowrap;
+    }
+
+    .card-body p {
+      font-size: 0.95rem;
+      color: var(--ink-muted);
+      margin: 0 0 22px;
+    }
+
+    .card-notes {
+      margin: 0 0 28px;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 8px;
+      font-size: 0.875rem;
+      color: var(--ink);
+    }
+
+    .card-notes li {
+      padding-left: 16px;
+      position: relative;
+    }
+
+    .card-notes li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 9px;
+      width: 6px;
+      height: 2px;
+      background: var(--deep-teal);
+    }
+
+    .card-cta {
+      margin-top: auto;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      align-self: flex-start;
+      padding: 11px 22px;
+      background: var(--ink);
+      color: var(--white);
+      font-size: 0.875rem;
+      font-weight: 500;
+      letter-spacing: 0.01em;
+      transition: background 0.2s ease;
+    }
+
+    .concept-card:hover .card-cta {
+      background: var(--deep-teal);
+    }
+
+    .note-band {
+      margin-top: 48px;
+      padding: 24px 28px;
+      background: var(--mist);
+      border-left: 3px solid var(--ink);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+      flex-wrap: wrap;
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+    }
+
+    .note-band strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px 0;
+      font-size: 0.8125rem;
+      color: var(--ink-muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 820px) {
+      .concepts { grid-template-columns: 1fr; }
+      main { padding: 40px 0 56px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="accent-bar" aria-hidden="true"></div>
+    <div class="container">
+      <header>
+        <div class="brand">
+          <img src="/assets/ascen-t-logo.jpg" alt="ASCEN-T Logo" />
+          <div class="brand-divider" aria-hidden="true"></div>
+          <div class="brand-meta">Homepage Design Concepts for Review</div>
+        </div>
+        <div class="studio-tag">Prepared by Snatcho Labs &middot; Baseline v1.0</div>
+      </header>
+
+      <main>
+        <div class="intro">
+          <h1>Two distinct directions for ASCEN-T</h1>
+          <p>
+            Both homepage concepts use Ink Teal (<code>#0E2F38</code>) and White as the dominant palette with logo accents applied judiciously, preserve Content Master v1.0 verbatim, and are structured to accommodate future articles, case studies, and partnership announcements.
+          </p>
+        </div>
+
+        <section class="concepts" aria-label="Homepage concepts">
+          <a href="/concept-a" class="concept-card">
+            <div class="preview preview-a" aria-hidden="true">
+              <svg class="mini-prism" viewBox="0 0 120 120" fill="none">
+                <polygon points="60,8 22,82 40,82 60,42" fill="#0E2F38" fill-opacity="0.08" stroke="#0E2F38" stroke-width="1"/>
+                <polygon points="64,28 102,98 84,98 64,60" fill="#17808C" fill-opacity="0.16" stroke="#17808C" stroke-width="1"/>
+                <polygon points="48,54 78,98 20,98" fill="#C9780B" fill-opacity="0.12" stroke="#0E2F38" stroke-width="1"/>
+              </svg>
+              <div class="mini-title">Connecting Global Expertise.</div>
+              <div>
+                <div class="mini-line"></div>
+                <div class="mini-row">
+                  <span>01 Foundations</span>
+                  <span>02 Transformation</span>
+                  <span>03 Excellence</span>
+                </div>
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="concept-name">
+                <h2>Concept A — Editorial Advisory</h2>
+                <span class="concept-label">Serif &middot; Calm</span>
+              </div>
+              <p>An understated, institutional monograph direction pairing Newsreader display typography with IBM Plex Sans, hairline dividers, and generous breathing room.</p>
+              <ul class="card-notes">
+                <li>Expandable numbered catalogue for all 8 capability pillars</li>
+                <li>Split-screen interactive directory for 6 industry verticals</li>
+                <li>Quiet editorial rhythm built for long-form insights and articles</li>
+              </ul>
+              <span class="card-cta">Open Concept A</span>
+            </div>
+          </a>
+
+          <a href="/concept-b" class="concept-card">
+            <div class="preview preview-b" aria-hidden="true">
+              <div class="preview-b-rail">
+                <div>
+                  <span></span>
+                  <span style="width:65%"></span>
+                </div>
+                <div class="dots">
+                  <div class="dot" style="background:#F0B323"></div>
+                  <div class="dot" style="background:#8DC63F"></div>
+                  <div class="dot" style="background:#17808C"></div>
+                </div>
+              </div>
+              <div class="preview-b-body">
+                <svg class="mini-prism" viewBox="0 0 120 120" fill="none">
+                  <polygon points="58,10 16,88 38,88 58,48" fill="#0E2F38" fill-opacity="0.92"/>
+                  <polygon points="62,24 106,102 82,102 62,64" fill="#17808C" fill-opacity="0.88"/>
+                  <polygon points="36,102 82,102 58,76" fill="#3E9E3A" fill-opacity="0.82"/>
+                  <polygon points="58,10 46,34 62,34" fill="#F0B323"/>
+                </svg>
+                <div class="preview-b-title">Enabling Regional Transformation.</div>
+                <div class="preview-b-tabs">
+                  <span>Foundations</span>
+                  <span>Transformation</span>
+                  <span>Excellence</span>
+                </div>
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="concept-name">
+                <h2>Concept B — Architectural Modernist</h2>
+                <span class="concept-label">Geometric &middot; Interactive</span>
+              </div>
+              <p>A crisp, precision-engineered layout using Plus Jakarta Sans, an Ink Teal architectural rail, and tactile client-side exploration across capabilities and sectors.</p>
+              <ul class="card-notes">
+                <li>Interactive ASCEN-T prism linked to Consult, Build, and Transform</li>
+                <li>Tabbed capability explorer and interactive industry detail stage</li>
+                <li>Modular architecture band mapping 2-year content expansion</li>
+              </ul>
+              <span class="card-cta">Open Concept B</span>
+            </div>
+          </a>
+        </section>
+
+        <div class="note-band">
+          <div><strong>Review note:</strong> These are interactive homepage concepts for visual &amp; structural approval. Once a direction is selected, we will build out all five dedicated pages, connect the enquiry form, and publish to the staging environment for final sign-off.</div>
+          <div>Dominant palette: <strong>#0E2F38</strong> &amp; <strong>#FFFFFF</strong></div>
+        </div>
+      </main>
+
+      <footer>
+        <div class="footer-inner">
+          <span>ASCEN-T &mdash; Prepared for Savio Monteiro, Founder &amp; CEO</span>
+          <span>Snatcho LLP (Snatcho Labs) &middot; labs@snatchoindia.com</span>
+        </div>
+      </footer>
+    </div>
+  </div>
+</body>
+</html>
