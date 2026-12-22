@@ -3,911 +3,108 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ASCEN-T — Connecting Global Expertise. Enabling Regional Transformation.</title>
+  <title>ASCEN-T — Immersive Intelligence | Concept A</title>
   <meta name="description" content="ASCEN-T is a UAE-based, vendor-agnostic technology advisory and ecosystem enablement firm working with regional systems integrators, enterprises and technology companies across the Middle East." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
-  <style>
-    :root {
-      --white: #ffffff;
-      --paper: #f6f8f9;
-      --rule: #d5dfe2;
-      --ink: #0e2f38;
-      --ink-deep: #092128;
-      --ink-muted: #466068;
-      --deep-teal: #17808c;
-      --green: #3e9e3a;
-      --lime: #8dc63f;
-      --amber: #c9780b;
-      --gold: #f0b323;
-      --serif: 'Newsreader', Georgia, serif;
-      --sans: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-      --max: 1200px;
-    }
-
-    *, *::before, *::after { box-sizing: border-box; }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      margin: 0;
-      background: var(--white);
-      color: var(--ink);
-      font-family: var(--sans);
-      font-size: 16px;
-      line-height: 1.65;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    a:focus-visible,
-    button:focus-visible {
-      outline: 2px solid var(--deep-teal);
-      outline-offset: 3px;
-    }
-
-    .container {
-      width: 100%;
-      max-width: var(--max);
-      margin: 0 auto;
-      padding: 0 32px;
-    }
-
-    /* Top hairline chromatic accent */
-    .top-rule {
-      height: 3px;
-      background: var(--ink);
-      position: relative;
-      overflow: hidden;
-    }
-
-    .top-rule::after {
-      content: "";
-      position: absolute;
-      right: 0;
-      top: 0;
-      bottom: 0;
-      width: 24%;
-      background: linear-gradient(90deg, var(--deep-teal) 0%, var(--deep-teal) 45%, var(--green) 45%, var(--green) 78%, var(--amber) 78%);
-    }
-
-    /* Header */
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      background: rgba(255, 255, 255, 0.96);
-      backdrop-filter: blur(8px);
-      border-bottom: 1px solid var(--rule);
-    }
-
-    .nav-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      height: 76px;
-      gap: 24px;
-    }
-
-    .logo-link {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .logo-link img {
-      height: 38px;
-      width: auto;
-      mix-blend-mode: multiply;
-      display: block;
-    }
-
-    nav.desktop-nav {
-      display: flex;
-      align-items: center;
-      gap: 32px;
-    }
-
-    nav.desktop-nav a {
-      font-size: 0.9rem;
-      font-weight: 500;
-      color: var(--ink-muted);
-      padding: 6px 0;
-      border-bottom: 1.5px solid transparent;
-      transition: color 0.2s ease, border-color 0.2s ease;
-    }
-
-    nav.desktop-nav a:hover,
-    nav.desktop-nav a.active {
-      color: var(--ink);
-      border-bottom-color: var(--ink);
-    }
-
-    .nav-cta {
-      padding: 9px 18px !important;
-      border: 1px solid var(--ink) !important;
-      color: var(--ink) !important;
-      font-weight: 500;
-      transition: background 0.2s ease, color 0.2s ease !important;
-    }
-
-    .nav-cta:hover {
-      background: var(--ink);
-      color: var(--white) !important;
-    }
-
-    .mobile-toggle {
-      display: none;
-      background: none;
-      border: 1px solid var(--rule);
-      padding: 8px 12px;
-      color: var(--ink);
-      font-family: var(--sans);
-      font-size: 0.875rem;
-      font-weight: 500;
-      cursor: pointer;
-    }
-
-    .mobile-menu {
-      display: none;
-      border-top: 1px solid var(--rule);
-      background: var(--white);
-      padding: 16px 32px 24px;
-    }
-
-    .mobile-menu.open {
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
-
-    .mobile-menu a {
-      font-size: 1rem;
-      font-weight: 500;
-      color: var(--ink);
-      padding: 6px 0;
-      border-bottom: 1px solid var(--paper);
-    }
-
-    /* Hero */
-    .hero {
-      padding: 88px 0 84px;
-      border-bottom: 1px solid var(--rule);
-    }
-
-    .hero-grid {
-      display: grid;
-      grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
-      gap: 64px;
-      align-items: center;
-    }
-
-    .hero-tagline {
-      font-size: 0.9rem;
-      font-weight: 500;
-      color: var(--deep-teal);
-      margin-bottom: 24px;
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .hero-tagline span.sep {
-      width: 4px;
-      height: 4px;
-      border-radius: 50%;
-      background: var(--ink);
-      opacity: 0.35;
-    }
-
-    .hero h1 {
-      font-family: var(--serif);
-      font-size: clamp(2.5rem, 4.8vw, 4rem);
-      font-weight: 400;
-      line-height: 1.1;
-      letter-spacing: -0.02em;
-      margin: 0 0 28px;
-      color: var(--ink);
-    }
-
-    .hero-lead {
-      font-size: 1.125rem;
-      line-height: 1.65;
-      color: var(--ink-muted);
-      max-width: 560px;
-      margin: 0 0 36px;
-    }
-
-    .hero-actions {
-      display: flex;
-      align-items: center;
-      gap: 28px;
-      flex-wrap: wrap;
-    }
-
-    .btn-primary {
-      display: inline-block;
-      background: var(--ink);
-      color: var(--white);
-      padding: 14px 28px;
-      font-size: 0.9375rem;
-      font-weight: 500;
-      border: 1px solid var(--ink);
-      transition: background 0.2s ease, border-color 0.2s ease;
-    }
-
-    .btn-primary:hover {
-      background: var(--deep-teal);
-      border-color: var(--deep-teal);
-    }
-
-    .link-underline {
-      font-size: 0.9375rem;
-      font-weight: 500;
-      color: var(--ink);
-      border-bottom: 1px solid var(--ink);
-      padding-bottom: 3px;
-      transition: color 0.2s ease, border-color 0.2s ease;
-    }
-
-    .link-underline:hover {
-      color: var(--deep-teal);
-      border-color: var(--deep-teal);
-    }
-
-    /* Architectural geometric plate on right */
-    .hero-visual {
-      display: flex;
-      justify-content: flex-end;
-    }
-
-    .prism-frame {
-      width: 100%;
-      max-width: 390px;
-      aspect-ratio: 4 / 4.2;
-      background: var(--paper);
-      border: 1px solid var(--rule);
-      padding: 36px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      position: relative;
-    }
-
-    .prism-frame svg {
-      width: 100%;
-      height: auto;
-      display: block;
-    }
-
-    .prism-caption {
-      border-top: 1px solid var(--rule);
-      padding-top: 16px;
-      display: flex;
-      justify-content: space-between;
-      font-size: 0.8rem;
-      color: var(--ink-muted);
-    }
-
-    .prism-caption strong {
-      color: var(--ink);
-      font-weight: 600;
-    }
-
-    /* Section base */
-    section {
-      padding: 96px 0;
-    }
-
-    section.tinted {
-      background: var(--paper);
-      border-top: 1px solid var(--rule);
-      border-bottom: 1px solid var(--rule);
-    }
-
-    .section-head {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr);
-      gap: 48px;
-      align-items: start;
-      margin-bottom: 60px;
-    }
-
-    .section-title {
-      font-family: var(--serif);
-      font-size: clamp(1.9rem, 3.2vw, 2.65rem);
-      font-weight: 400;
-      line-height: 1.18;
-      letter-spacing: -0.015em;
-      margin: 0;
-      color: var(--ink);
-    }
-
-    .section-intro {
-      font-size: 1.05rem;
-      color: var(--ink-muted);
-      margin: 0;
-      max-width: 620px;
-    }
-
-    .section-intro + .section-intro {
-      margin-top: 16px;
-    }
-
-    /* Consult / Build / Transform band */
-    .pillars-strip {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      border-top: 1px solid var(--ink);
-      border-bottom: 1px solid var(--rule);
-      margin-top: 56px;
-    }
-
-    .pillar-col {
-      padding: 36px 32px 36px 0;
-      border-right: 1px solid var(--rule);
-    }
-
-    .pillar-col:not(:first-child) {
-      padding-left: 32px;
-    }
-
-    .pillar-col:last-child {
-      border-right: none;
-      padding-right: 0;
-    }
-
-    .pillar-accent {
-      width: 28px;
-      height: 3px;
-      margin-bottom: 20px;
-    }
-
-    .pillar-col h3 {
-      font-family: var(--serif);
-      font-size: 1.55rem;
-      font-weight: 400;
-      margin: 0 0 12px;
-      color: var(--ink);
-    }
-
-    .pillar-col p {
-      font-size: 0.96rem;
-      color: var(--ink-muted);
-      margin: 0;
-    }
-
-    /* Capabilities — Expandable Indexed Catalogue */
-    .cap-group {
-      margin-top: 48px;
-    }
-
-    .cap-group:first-of-type {
-      margin-top: 0;
-    }
-
-    .cap-group-header {
-      display: grid;
-      grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.6fr);
-      gap: 32px;
-      padding-bottom: 18px;
-      border-bottom: 1.5px solid var(--ink);
-      align-items: baseline;
-    }
-
-    .cap-group-header h3 {
-      font-family: var(--serif);
-      font-size: 1.6rem;
-      font-weight: 400;
-      margin: 0;
-      color: var(--ink);
-    }
-
-    .cap-group-header p {
-      margin: 0;
-      color: var(--ink-muted);
-      font-size: 0.96rem;
-    }
-
-    .cap-item {
-      border-bottom: 1px solid var(--rule);
-    }
-
-    .cap-trigger {
-      width: 100%;
-      background: none;
-      border: none;
-      padding: 24px 0;
-      display: grid;
-      grid-template-columns: 56px minmax(0, 1fr) 36px;
-      gap: 20px;
-      align-items: center;
-      text-align: left;
-      cursor: pointer;
-      color: var(--ink);
-      font-family: var(--sans);
-      transition: background 0.15s ease;
-    }
-
-    .cap-trigger:hover .cap-name {
-      color: var(--deep-teal);
-    }
-
-    .cap-num {
-      font-size: 0.875rem;
-      font-weight: 500;
-      color: var(--ink-muted);
-      font-variant-numeric: tabular-nums;
-    }
-
-    .cap-name {
-      font-size: 1.125rem;
-      font-weight: 500;
-      transition: color 0.15s ease;
-    }
-
-    .cap-sub {
-      display: block;
-      font-size: 0.9rem;
-      font-weight: 400;
-      color: var(--ink-muted);
-      margin-top: 4px;
-    }
-
-    .cap-icon {
-      width: 24px;
-      height: 24px;
-      position: relative;
-      justify-self: end;
-    }
-
-    .cap-icon::before,
-    .cap-icon::after {
-      content: "";
-      position: absolute;
-      background: var(--ink);
-      transition: transform 0.2s ease, opacity 0.2s ease;
-    }
-
-    .cap-icon::before {
-      width: 14px;
-      height: 1.5px;
-      top: 11px;
-      left: 5px;
-    }
-
-    .cap-icon::after {
-      width: 1.5px;
-      height: 14px;
-      top: 5px;
-      left: 11px;
-    }
-
-    .cap-item.open .cap-icon::after {
-      transform: rotate(90deg);
-      opacity: 0;
-    }
-
-    .cap-panel {
-      display: none;
-      padding: 0 36px 28px 76px;
-    }
-
-    .cap-item.open .cap-panel {
-      display: block;
-    }
-
-    .cap-panel ul {
-      margin: 0;
-      padding-left: 18px;
-      color: var(--ink-muted);
-      font-size: 0.95rem;
-      display: grid;
-      gap: 8px;
-      max-width: 760px;
-    }
-
-    /* Industries — Split Interactive Directory */
-    .industries-split {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
-      gap: 56px;
-      border-top: 1px solid var(--ink);
-      padding-top: 40px;
-      align-items: start;
-    }
-
-    .industry-list {
-      display: flex;
-      flex-direction: column;
-    }
-
-    .industry-btn {
-      background: none;
-      border: none;
-      border-bottom: 1px solid var(--rule);
-      padding: 20px 12px 20px 0;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      text-align: left;
-      cursor: pointer;
-      font-family: var(--serif);
-      font-size: 1.35rem;
-      color: var(--ink-muted);
-      transition: color 0.2s ease, padding-left 0.2s ease, border-color 0.2s ease;
-    }
-
-    .industry-btn:hover {
-      color: var(--ink);
-    }
-
-    .industry-btn.active {
-      color: var(--ink);
-      font-weight: 500;
-      border-bottom-color: var(--ink);
-      padding-left: 14px;
-      position: relative;
-    }
-
-    .industry-btn.active::before {
-      content: "";
-      position: absolute;
-      left: 0;
-      top: 18px;
-      bottom: 18px;
-      width: 3px;
-      background: var(--deep-teal);
-    }
-
-    .industry-btn span.idx {
-      font-family: var(--sans);
-      font-size: 0.8rem;
-      color: var(--ink-muted);
-      font-variant-numeric: tabular-nums;
-    }
-
-    .industry-detail {
-      background: var(--paper);
-      border: 1px solid var(--rule);
-      padding: 44px;
-      min-height: 360px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-
-    .industry-detail h3 {
-      font-family: var(--serif);
-      font-size: 1.85rem;
-      font-weight: 400;
-      margin: 0 0 14px;
-      color: var(--ink);
-      line-height: 1.2;
-    }
-
-    .industry-detail p.lead {
-      font-size: 1.05rem;
-      color: var(--ink-muted);
-      margin: 0 0 28px;
-    }
-
-    .industry-detail ul {
-      margin: 0 0 32px;
-      padding-left: 18px;
-      display: grid;
-      gap: 10px;
-      color: var(--ink);
-      font-size: 0.96rem;
-    }
-
-    /* Why ASCEN-T */
-    .why-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 0 56px;
-      border-top: 1px solid var(--ink);
-    }
-
-    .why-item {
-      padding: 32px 0;
-      border-bottom: 1px solid var(--rule);
-    }
-
-    .why-item h3 {
-      font-family: var(--serif);
-      font-size: 1.35rem;
-      font-weight: 500;
-      margin: 0 0 10px;
-      color: var(--ink);
-    }
-
-    .why-item p {
-      margin: 0;
-      font-size: 0.96rem;
-      color: var(--ink-muted);
-      max-width: 500px;
-    }
-
-    /* Future-ready Evolution Band */
-    .evolution-grid {
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 24px;
-      margin-top: 32px;
-    }
-
-    .evo-slot {
-      border-top: 2px solid var(--rule);
-      padding-top: 18px;
-    }
-
-    .evo-slot h4 {
-      font-family: var(--sans);
-      font-size: 0.95rem;
-      font-weight: 600;
-      margin: 0 0 8px;
-      color: var(--ink);
-    }
-
-    .evo-slot p {
-      margin: 0;
-      font-size: 0.875rem;
-      color: var(--ink-muted);
-    }
-
-    /* Closing CTA Band */
-    .cta-band {
-      background: var(--ink);
-      color: var(--white);
-      padding: 88px 0;
-    }
-
-    .cta-inner {
-      display: grid;
-      grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.7fr);
-      gap: 48px;
-      align-items: end;
-    }
-
-    .cta-band h2 {
-      font-family: var(--serif);
-      font-size: clamp(2rem, 3.6vw, 3rem);
-      font-weight: 400;
-      line-height: 1.15;
-      margin: 0 0 18px;
-      color: var(--white);
-    }
-
-    .cta-band p {
-      margin: 0;
-      color: rgba(255, 255, 255, 0.8);
-      font-size: 1.05rem;
-      max-width: 560px;
-    }
-
-    .cta-contact {
-      display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-      gap: 16px;
-    }
-
-    .btn-light {
-      display: inline-block;
-      background: var(--white);
-      color: var(--ink);
-      padding: 14px 28px;
-      font-size: 0.95rem;
-      font-weight: 500;
-      border: 1px solid var(--white);
-      transition: background 0.2s ease, color 0.2s ease;
-    }
-
-    .btn-light:hover {
-      background: var(--paper);
-      color: var(--deep-teal);
-    }
-
-    .cta-meta {
-      font-size: 0.9rem;
-      color: rgba(255, 255, 255, 0.78);
-    }
-
-    .cta-meta a:hover {
-      color: var(--white);
-      text-decoration: underline;
-    }
-
-    /* Footer */
-    footer {
-      background: var(--ink-deep);
-      color: rgba(255, 255, 255, 0.72);
-      padding: 40px 0;
-      font-size: 0.875rem;
-    }
-
-    .footer-inner {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 24px;
-      flex-wrap: wrap;
-    }
-
-    .footer-links {
-      display: flex;
-      gap: 24px;
-      flex-wrap: wrap;
-    }
-
-    .footer-links a:hover {
-      color: var(--white);
-    }
-
-    /* Discreet Concept Switcher */
-    .concept-switcher {
-      position: fixed;
-      right: 20px;
-      bottom: 20px;
-      z-index: 60;
-      display: flex;
-      align-items: center;
-      background: var(--white);
-      border: 1px solid var(--ink);
-      box-shadow: 0 10px 28px rgba(14, 47, 56, 0.14);
-      font-size: 0.8rem;
-      font-weight: 500;
-    }
-
-    .concept-switcher a {
-      padding: 9px 14px;
-      color: var(--ink);
-      border-right: 1px solid var(--rule);
-      transition: background 0.15s ease, color 0.15s ease;
-    }
-
-    .concept-switcher a:last-child {
-      border-right: none;
-    }
-
-    .concept-switcher a:hover {
-      background: var(--paper);
-    }
-
-    .concept-switcher a.current {
-      background: var(--ink);
-      color: var(--white);
-    }
-
-    /* Responsive */
-    @media (max-width: 960px) {
-      .hero-grid,
-      .section-head,
-      .industries-split,
-      .cta-inner,
-      .cap-group-header {
-        grid-template-columns: 1fr;
-        gap: 32px;
-      }
-
-      .hero-visual { justify-content: flex-start; }
-      .prism-frame { max-width: 340px; }
-
-      .pillars-strip {
-        grid-template-columns: 1fr;
-      }
-
-      .pillar-col,
-      .pillar-col:not(:first-child) {
-        padding: 28px 0;
-        border-right: none;
-        border-bottom: 1px solid var(--rule);
-      }
-
-      .pillar-col:last-child { border-bottom: none; }
-
-      .why-grid { grid-template-columns: 1fr; }
-      .evolution-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    }
-
-    @media (max-width: 720px) {
-      .container { padding: 0 20px; }
-      nav.desktop-nav { display: none; }
-      .mobile-toggle { display: inline-block; }
-      .hero { padding: 52px 0 56px; }
-      section { padding: 64px 0; }
-      .cap-panel { padding: 0 0 24px 0; }
-      .cap-trigger { grid-template-columns: 40px minmax(0, 1fr) 28px; gap: 12px; }
-      .industry-detail { padding: 28px 24px; }
-      .evolution-grid { grid-template-columns: 1fr; }
-      .concept-switcher { left: 12px; right: 12px; bottom: 12px; justify-content: space-between; }
-      .concept-switcher a { flex: 1; text-align: center; padding: 9px 8px; }
-    }
-  </style>
+  <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <div class="top-rule" aria-hidden="true"></div>
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <div class="depth-rail" id="depthRail" aria-hidden="true"></div>
 
-  <header>
+  <header class="site-header">
     <div class="container nav-inner">
-      <a href="#home" class="logo-link" aria-label="ASCEN-T Home">
-        <img src="/assets/ascen-t-logo.jpg" alt="ASCEN-T" />
+      <a href="./index.html" class="logo-link" aria-label="ASCEN-T Home">
+        <img src="../assets/ascen-t-logo.jpg" alt="ASCEN-T" />
       </a>
       <nav class="desktop-nav" aria-label="Primary navigation">
-        <a href="#home" class="active">Home</a>
-        <a href="#about">About Us</a>
-        <a href="#capabilities">Capabilities</a>
-        <a href="#industries">Industries</a>
-        <a href="#contact" class="nav-cta">Contact</a>
+        <a href="./index.html" class="active">Home</a>
+        <a href="./about.html">About Us</a>
+        <a href="./capabilities.html">Capabilities</a>
+        <a href="./industries.html">Industries</a>
+        <a href="./contact.html" class="nav-cta">Contact</a>
       </nav>
       <button class="mobile-toggle" id="mobileToggle" aria-expanded="false" aria-controls="mobileMenu">Menu</button>
     </div>
     <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
-      <a href="#home">Home</a>
-      <a href="#about">About Us</a>
-      <a href="#capabilities">Capabilities</a>
-      <a href="#industries">Industries</a>
-      <a href="#contact">Contact</a>
+      <a href="./index.html" class="active">Home</a>
+      <a href="./about.html">About Us</a>
+      <a href="./capabilities.html">Capabilities</a>
+      <a href="./industries.html">Industries</a>
+      <a href="./contact.html">Contact</a>
     </nav>
   </header>
 
-  <main id="home">
-    <!-- Hero -->
-    <section class="hero">
-      <div class="container hero-grid">
-        <div>
-          <div class="hero-tagline">
-            <span>Consult</span><span class="sep" aria-hidden="true"></span>
-            <span>Build</span><span class="sep" aria-hidden="true"></span>
-            <span>Transform</span>
+  <main id="main">
+    <!-- IMMERSIVE 3D HERO CHAMBER -->
+    <section class="hero-chamber" aria-label="ASCEN-T hero">
+      <canvas id="intelScene" aria-hidden="true"></canvas>
+
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <div class="hero-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>United Arab Emirates &middot; Technology Ecosystem Advisory</span>
           </div>
           <h1>Connecting Global Expertise.<br />Enabling Regional Transformation.</h1>
           <p class="hero-lead">
             A collaborative technology ecosystem bringing together specialist capabilities, industry knowledge and regional market understanding to address complex enterprise requirements across the Middle East.
           </p>
           <div class="hero-actions">
-            <a href="#capabilities" class="btn-primary">Explore Our Capabilities</a>
-            <a href="#about" class="link-underline">About ASCEN-T</a>
+            <a href="#capabilities-constellation" class="btn-primary">Explore Ecosystem Map</a>
+            <a href="./about.html" class="link-line">About ASCEN-T</a>
           </div>
         </div>
+      </div>
 
-        <div class="hero-visual" aria-hidden="true">
-          <div class="prism-frame">
-            <svg viewBox="0 0 320 260" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <!-- Quiet architectural grid -->
-              <line x1="20" y1="220" x2="300" y2="220" stroke="#D5DFE2" stroke-width="1"/>
-              <line x1="160" y1="16" x2="160" y2="236" stroke="#E4ECEF" stroke-width="1" stroke-dasharray="3 4"/>
-              <!-- Faceted planes derived from ASCEN-T emblem -->
-              <polygon points="154,18 62,196 108,196 154,104" fill="#0E2F38"/>
-              <polygon points="154,18 176,58 148,106" fill="#C9780B" fill-opacity="0.88"/>
-              <polygon points="168,66 258,218 214,218 168,136" fill="#17808C"/>
-              <polygon points="168,66 196,112 168,136" fill="#3E9E3A" fill-opacity="0.9"/>
-              <polygon points="104,218 218,218 158,158" fill="#0E2F38" fill-opacity="0.12" stroke="#0E2F38" stroke-width="1.2"/>
-              <polygon points="158,158 188,188 128,188" fill="#8DC63F" fill-opacity="0.65"/>
-            </svg>
-            <div class="prism-caption">
-              <span><strong>United Arab Emirates</strong></span>
-              <span>Vendor-Agnostic Advisory</span>
-            </div>
+      <div class="hero-hud">
+        <div class="container hero-hud-inner">
+          <div class="hud-pillars">
+            <span><i class="hud-dot" style="background: var(--amber);"></i><strong>Consult</strong></span>
+            <span><i class="hud-dot" style="background: var(--green);"></i><strong>Build</strong></span>
+            <span><i class="hud-dot" style="background: var(--deep-teal);"></i><strong>Transform</strong></span>
           </div>
+          <div>Move cursor to orbit spatial lattice &middot; Scroll to explore</div>
         </div>
       </div>
     </section>
 
-    <!-- About / Consult Build Transform -->
-    <section id="about">
-      <div class="container">
-        <div class="section-head">
-          <h2 class="section-title">Technology Expertise.<br />Collaborative Approach.</h2>
-          <div>
+    <!-- CHAPTER 01: PINNED SCROLL STORYTELLING -->
+    <section class="story-section" aria-label="Advisory methodology">
+      <div class="container story-layout">
+        <div class="story-sticky-col">
+          <div class="story-stage-frame">
+            <svg class="story-svg" viewBox="0 0 360 280" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ascending geometric representation of Consult, Build and Transform">
+              <line x1="20" y1="244" x2="340" y2="244" stroke="#D0DCE0" stroke-width="1"/>
+              <line x1="180" y1="16" x2="180" y2="256" stroke="#E3ECEF" stroke-width="1" stroke-dasharray="4 4"/>
+              <!-- Phase 01: Consult -->
+              <g class="phase-shape" data-phase="consult">
+                <polygon points="180,22 72,226 122,226 180,118" fill="#0E2F38"/>
+                <polygon points="180,22 204,68 168,136 156,112" fill="#C9780B" fill-opacity="0.9"/>
+              </g>
+              <!-- Phase 02: Build -->
+              <g class="phase-shape dim" data-phase="build">
+                <polygon points="94,244 244,244 168,154" fill="#3E9E3A"/>
+                <polygon points="94,244 168,154 148,196 122,244" fill="#8DC63F"/>
+              </g>
+              <!-- Phase 03: Transform -->
+              <g class="phase-shape dim" data-phase="transform">
+                <polygon points="196,68 298,244 248,244 196,152" fill="#17808C"/>
+                <polygon points="196,68 220,112 196,152" fill="#0E2F38"/>
+              </g>
+            </svg>
+            <div class="story-meta">
+              <strong id="storyPhaseLabel">Phase 01 — Consult</strong>
+              <span id="storyPhaseDesc">Advisory &amp; Alignment</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="story-steps-col">
+          <div class="story-intro-block">
+            <h2 class="section-title" style="margin-bottom: 18px;">Technology Expertise.<br />Collaborative Approach.</h2>
             <p class="section-intro">
               ASCEN-T is a UAE-based, vendor-agnostic technology advisory and ecosystem enablement firm working with regional systems integrators, enterprises and technology companies across the Middle East.
             </p>
@@ -915,257 +112,189 @@
               Through a curated ecosystem of established technology and engineering partners, we bring together complementary capabilities, industry experience and regional market understanding to address complex business and technology requirements.
             </p>
           </div>
-        </div>
 
-        <div class="pillars-strip">
-          <div class="pillar-col">
-            <div class="pillar-accent" style="background: var(--amber);"></div>
+          <article class="story-step active" data-phase="consult">
+            <div class="story-step-num"><i style="background: var(--amber);"></i>01 / Methodology</div>
             <h3>Consult</h3>
             <p>Understand business requirements, evaluate technology choices and align the right specialist expertise.</p>
-          </div>
-          <div class="pillar-col">
-            <div class="pillar-accent" style="background: var(--green);"></div>
+          </article>
+
+          <article class="story-step" data-phase="build">
+            <div class="story-step-num"><i style="background: var(--green);"></i>02 / Methodology</div>
             <h3>Build</h3>
             <p>Bring together complementary technology and engineering capabilities to design, develop and deliver enterprise solutions.</p>
-          </div>
-          <div class="pillar-col">
-            <div class="pillar-accent" style="background: var(--deep-teal);"></div>
+          </article>
+
+          <article class="story-step" data-phase="transform">
+            <div class="story-step-num"><i style="background: var(--deep-teal);"></i>03 / Methodology</div>
             <h3>Transform</h3>
             <p>Enable organisations to modernise their technology landscape, improve operational effectiveness and create sustainable business value.</p>
-          </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- Capabilities -->
-    <section id="capabilities" class="tinted">
-      <div class="container">
+    <!-- CHAPTER 02: INTERACTIVE CAPABILITY CONSTELLATION -->
+    <section class="section vapor" id="capabilities-constellation">
+      <div class="container reveal">
         <div class="section-head">
-          <h2 class="section-title">Our Technology Capabilities</h2>
-          <p class="section-intro">
-            Our technology ecosystem brings together complementary engineering and advisory capabilities across three strategic areas. Select any pillar below to inspect its scope.
-          </p>
-        </div>
-
-        <!-- Group 1: Technology Foundations -->
-        <div class="cap-group">
-          <div class="cap-group-header">
-            <h3>Technology Foundations</h3>
-            <p>Building connected, scalable and modern enterprise technology landscapes.</p>
-          </div>
-
-          <div class="cap-item open">
-            <button class="cap-trigger" aria-expanded="true">
-              <span class="cap-num">01</span>
-              <span>
-                <span class="cap-name">Enterprise Integration &amp; API Economy</span>
-                <span class="cap-sub">Connect applications, services, data and business ecosystems through modern integration architectures.</span>
-              </span>
-              <span class="cap-icon" aria-hidden="true"></span>
-            </button>
-            <div class="cap-panel">
-              <ul>
-                <li>Enterprise application integration, messaging and middleware modernisation — IBM App Connect Enterprise, IBM MQ, Oracle SOA Suite and WebLogic.</li>
-                <li>API design, management, integration and governance — IBM API Connect, IBM webMethods, WSO2, MuleSoft, Kong and Apigee.</li>
-                <li>B2B and EDI integration — IBM Sterling B2B Integration.</li>
-                <li>Integration platform upgrades, migration, engineering and support.</li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="cap-item">
-            <button class="cap-trigger" aria-expanded="false">
-              <span class="cap-num">02</span>
-              <span>
-                <span class="cap-name">Data Engineering &amp; Intelligence</span>
-                <span class="cap-sub">Build connected, governed and actionable data foundations for enterprise decision-making.</span>
-              </span>
-              <span class="cap-icon" aria-hidden="true"></span>
-            </button>
-            <div class="cap-panel">
-              <ul>
-                <li>Data engineering and pipeline development — IBM DataStage and Apache Spark.</li>
-                <li>Event streaming and change data capture — Apache Kafka, Confluent and IBM CDC.</li>
-                <li>Modern data platforms and lakehouse architectures — IBM watsonx.data, Microsoft Fabric, Azure Synapse and Apache Iceberg.</li>
-                <li>Database engineering — PostgreSQL, EDB and Microsoft SQL Server.</li>
-                <li>Data governance, business intelligence and analytics — Microsoft Power BI, IBM Cognos Analytics and Tableau.</li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="cap-item">
-            <button class="cap-trigger" aria-expanded="false">
-              <span class="cap-num">05</span>
-              <span>
-                <span class="cap-name">Platform Engineering &amp; Modernisation</span>
-                <span class="cap-sub">Engineer and modernise scalable, distributed and mission-critical enterprise platforms.</span>
-              </span>
-              <span class="cap-icon" aria-hidden="true"></span>
-            </button>
-            <div class="cap-panel">
-              <ul>
-                <li>High-throughput application and distributed platform engineering.</li>
-                <li>Cloud-native application modernisation, microservices and application engineering — Microsoft Azure and .NET.</li>
-                <li>Enterprise open-source and database platforms — PostgreSQL, MongoDB, YugabyteDB, Elasticsearch and NGINX.</li>
-                <li>Containerisation, DevOps and infrastructure automation — Kubernetes, Docker and Terraform.</li>
-              </ul>
+          <h2 class="section-title">Capability Constellation</h2>
+          <div>
+            <p class="section-intro">
+              Select any node in the architecture map below to inspect how our eight capability pillars connect across Technology Foundations, Business Transformation and Operational Excellence.
+            </p>
+            <div class="constellation-pills" aria-label="Quick capability selector">
+              <button class="constellation-pill active" data-pillar="01">01 Integration</button>
+              <button class="constellation-pill" data-pillar="02">02 Data</button>
+              <button class="constellation-pill" data-pillar="05">05 Platform</button>
+              <button class="constellation-pill" data-pillar="03">03 AI</button>
+              <button class="constellation-pill" data-pillar="04">04 Business Apps</button>
+              <button class="constellation-pill" data-pillar="06">06 Commerce</button>
+              <button class="constellation-pill" data-pillar="07">07 Assets</button>
+              <button class="constellation-pill" data-pillar="08">08 Resilience</button>
             </div>
           </div>
         </div>
 
-        <!-- Group 2: Business Transformation -->
-        <div class="cap-group">
-          <div class="cap-group-header">
-            <h3>Business Transformation</h3>
-            <p>Enabling intelligent, digitally connected and agile business operations.</p>
-          </div>
+        <div class="constellation-grid">
+          <div class="constellation-canvas">
+            <svg class="constellation-svg" viewBox="0 0 640 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Interactive constellation linking ASCEN-T capability pillars">
+              <!-- Subtle orbital rings -->
+              <circle cx="320" cy="210" r="168" stroke="#E0E9EC" stroke-width="1" stroke-dasharray="4 5"/>
+              <circle cx="320" cy="210" r="112" stroke="#E6EEF0" stroke-width="1"/>
 
-          <div class="cap-item">
-            <button class="cap-trigger" aria-expanded="false">
-              <span class="cap-num">03</span>
-              <span>
-                <span class="cap-name">Enterprise AI &amp; Intelligent Automation</span>
-                <span class="cap-sub">Apply enterprise AI and automation to improve decisions, productivity and business workflows.</span>
-              </span>
-              <span class="cap-icon" aria-hidden="true"></span>
-            </button>
-            <div class="cap-panel">
-              <ul>
-                <li>AI assistants, agentic AI and enterprise knowledge solutions, including retrieval-augmented generation (RAG).</li>
-                <li>Intelligent workflow automation — IBM watsonx Orchestrate, Microsoft Copilot and Power Platform.</li>
-                <li>AI development and governance — IBM watsonx.ai and watsonx.governance.</li>
-                <li>Use-case design across finance, procurement, sales, HR, IT and executive functions.</li>
-              </ul>
+              <!-- Hub edges -->
+              <line class="c-edge active" data-pillar="01" x1="320" y1="210" x2="146" y2="112"/>
+              <line class="c-edge" data-pillar="02" x1="320" y1="210" x2="112" y2="224"/>
+              <line class="c-edge" data-pillar="05" x1="320" y1="210" x2="178" y2="338"/>
+              <line class="c-edge" data-pillar="03" x1="320" y1="210" x2="320" y2="56"/>
+              <line class="c-edge" data-pillar="04" x1="320" y1="210" x2="492" y2="112"/>
+              <line class="c-edge" data-pillar="06" x1="320" y1="210" x2="528" y2="228"/>
+              <line class="c-edge" data-pillar="07" x1="320" y1="210" x2="462" y2="338"/>
+              <line class="c-edge" data-pillar="08" x1="320" y1="210" x2="320" y2="366"/>
+
+              <!-- Secondary lattice links -->
+              <line x1="146" y1="112" x2="112" y2="224" stroke="#E3ECEF" stroke-width="1"/>
+              <line x1="112" y1="224" x2="178" y2="338" stroke="#E3ECEF" stroke-width="1"/>
+              <line x1="492" y1="112" x2="528" y2="228" stroke="#E3ECEF" stroke-width="1"/>
+              <line x1="320" y1="56" x2="492" y2="112" stroke="#E3ECEF" stroke-width="1"/>
+              <line x1="462" y1="338" x2="320" y2="366" stroke="#E3ECEF" stroke-width="1"/>
+
+              <!-- Core Hub -->
+              <circle cx="320" cy="210" r="40" fill="#0E2F38"/>
+              <circle cx="320" cy="210" r="46" stroke="#0E2F38" stroke-opacity="0.18" stroke-width="1"/>
+              <text x="320" y="207" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="600" letter-spacing="1.2">ASCEN-T</text>
+              <text x="320" y="222" text-anchor="middle" fill="rgba(255,255,255,0.72)" font-size="9">ECOSYSTEM</text>
+
+              <!-- Interactive Pillar Nodes -->
+              <g class="c-node" role="button" tabindex="0" data-pillar="01" aria-label="Pillar 01: Enterprise Integration & API Economy">
+                <circle class="core" cx="146" cy="112" r="23" fill="#0E2F38" stroke="#C9780B" stroke-width="2.5"/>
+                <text class="num-label" x="146" y="116" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="600">01</text>
+                <text x="146" y="148" text-anchor="middle" fill="#0E2F38" font-size="10.5" font-weight="500">Integration &amp; API</text>
+              </g>
+              <g class="c-node" role="button" tabindex="0" data-pillar="02" aria-label="Pillar 02: Data Engineering & Intelligence">
+                <circle class="core" cx="112" cy="224" r="19" fill="#FFFFFF" stroke="#0E2F38" stroke-width="1.5"/>
+                <text class="num-label" x="112" y="228" text-anchor="middle" fill="#0E2F38" font-size="11" font-weight="600">02</text>
+                <text x="112" y="256" text-anchor="middle" fill="#405B63" font-size="10.5" font-weight="500">Data &amp; Intelligence</text>
+              </g>
+              <g class="c-node" role="button" tabindex="0" data-pillar="05" aria-label="Pillar 05: Platform Engineering & Modernisation">
+                <circle class="core" cx="178" cy="338" r="19" fill="#FFFFFF" stroke="#0E2F38" stroke-width="1.5"/>
+                <text class="num-label" x="178" y="342" text-anchor="middle" fill="#0E2F38" font-size="11" font-weight="600">05</text>
+                <text x="178" y="370" text-anchor="middle" fill="#405B63" font-size="10.5" font-weight="500">Platform Eng.</text>
+              </g>
+              <g class="c-node" role="button" tabindex="0" data-pillar="03" aria-label="Pillar 03: Enterprise AI & Intelligent Automation">
+                <circle class="core" cx="320" cy="56" r="19" fill="#FFFFFF" stroke="#0E2F38" stroke-width="1.5"/>
+                <text class="num-label" x="320" y="60" text-anchor="middle" fill="#0E2F38" font-size="11" font-weight="600">03</text>
+                <text x="320" y="26" text-anchor="middle" fill="#405B63" font-size="10.5" font-weight="500">Enterprise AI</text>
+              </g>
+              <g class="c-node" role="button" tabindex="0" data-pillar="04" aria-label="Pillar 04: Enterprise Business Applications">
+                <circle class="core" cx="492" cy="112" r="19" fill="#FFFFFF" stroke="#0E2F38" stroke-width="1.5"/>
+                <text class="num-label" x="492" y="116" text-anchor="middle" fill="#0E2F38" font-size="11" font-weight="600">04</text>
+                <text x="492" y="148" text-anchor="middle" fill="#405B63" font-size="10.5" font-weight="500">Business Apps</text>
+              </g>
+              <g class="c-node" role="button" tabindex="0" data-pillar="06" aria-label="Pillar 06: Digital Commerce & Order Management">
+                <circle class="core" cx="528" cy="228" r="19" fill="#FFFFFF" stroke="#0E2F38" stroke-width="1.5"/>
+                <text class="num-label" x="528" y="232" text-anchor="middle" fill="#0E2F38" font-size="11" font-weight="600">06</text>
+                <text x="528" y="260" text-anchor="middle" fill="#405B63" font-size="10.5" font-weight="500">Digital Commerce</text>
+              </g>
+              <g class="c-node" role="button" tabindex="0" data-pillar="07" aria-label="Pillar 07: Intelligent Asset Management">
+                <circle class="core" cx="462" cy="338" r="19" fill="#FFFFFF" stroke="#0E2F38" stroke-width="1.5"/>
+                <text class="num-label" x="462" y="342" text-anchor="middle" fill="#0E2F38" font-size="11" font-weight="600">07</text>
+                <text x="462" y="370" text-anchor="middle" fill="#405B63" font-size="10.5" font-weight="500">Asset Mgmt.</text>
+              </g>
+              <g class="c-node" role="button" tabindex="0" data-pillar="08" aria-label="Pillar 08: Enterprise Resilience & Governance">
+                <circle class="core" cx="320" cy="366" r="19" fill="#FFFFFF" stroke="#0E2F38" stroke-width="1.5"/>
+                <text class="num-label" x="320" y="370" text-anchor="middle" fill="#0E2F38" font-size="11" font-weight="600">08</text>
+                <text x="320" y="398" text-anchor="middle" fill="#405B63" font-size="10.5" font-weight="500">Resilience &amp; GRC</text>
+              </g>
+            </svg>
+
+            <div class="constellation-legend">
+              <span><i class="hud-dot" style="background: var(--amber);"></i>Technology Foundations</span>
+              <span><i class="hud-dot" style="background: var(--green);"></i>Business Transformation</span>
+              <span><i class="hud-dot" style="background: var(--deep-teal);"></i>Operational Excellence</span>
             </div>
           </div>
 
-          <div class="cap-item">
-            <button class="cap-trigger" aria-expanded="false">
-              <span class="cap-num">04</span>
-              <span>
-                <span class="cap-name">Enterprise Business Applications</span>
-                <span class="cap-sub">Modernise core business processes and customer engagement through enterprise application platforms.</span>
-              </span>
-              <span class="cap-icon" aria-hidden="true"></span>
-            </button>
-            <div class="cap-panel">
-              <ul>
-                <li>ERP and supply chain applications — Microsoft Dynamics 365 Finance &amp; Operations, Business Central and Supply Chain Management.</li>
-                <li>Customer engagement — Dynamics 365 Sales and Customer Service; Salesforce Sales, Service, Marketing, Experience and Financial Services Clouds.</li>
-                <li>Subscription business enablement — Zuora.</li>
-                <li>Workplace collaboration and low-code development — Microsoft 365, SharePoint, Teams, Power Platform and Salesforce Platform.</li>
-                <li>Application implementation, upgrades, migration, integration and ongoing support.</li>
-              </ul>
+          <aside class="dossier-panel" aria-live="polite">
+            <div>
+              <div class="dossier-top-meta">
+                <span id="dossierGroup">Technology Foundations</span>
+                <span id="dossierNum">Pillar 01</span>
+              </div>
+              <div class="dossier-accent" id="dossierAccent" style="background: var(--amber); margin-top: 22px;"></div>
+              <h3 id="dossierTitle">Enterprise Integration &amp; API Economy</h3>
+              <p class="dossier-lead" id="dossierLead">Connect applications, services, data and business ecosystems through modern integration architectures.</p>
+              <ul class="dossier-list" id="dossierList"></ul>
             </div>
-          </div>
-
-          <div class="cap-item">
-            <button class="cap-trigger" aria-expanded="false">
-              <span class="cap-num">06</span>
-              <span>
-                <span class="cap-name">Digital Commerce &amp; Order Management</span>
-                <span class="cap-sub">Enable connected commerce experiences and integrated order fulfilment across channels.</span>
-              </span>
-              <span class="cap-icon" aria-hidden="true"></span>
-            </button>
-            <div class="cap-panel">
-              <ul>
-                <li>Enterprise and composable commerce — HCL Commerce, commercetools, Shopify Plus, Spryker, Emporix and Elastic Path.</li>
-                <li>Order management and orchestration — IBM Sterling Order Management and Fluent Commerce.</li>
-                <li>Marketplace enablement — Mirakl.</li>
-                <li>Commerce replatforming, storefront engineering, omnichannel integration and fulfilment process enablement.</li>
-              </ul>
+            <div>
+              <a href="./capabilities.html" class="btn-light">Explore All 8 Pillars</a>
             </div>
-          </div>
-        </div>
-
-        <!-- Group 3: Operational Excellence -->
-        <div class="cap-group">
-          <div class="cap-group-header">
-            <h3>Operational Excellence</h3>
-            <p>Enhancing asset performance, operational resilience and enterprise governance.</p>
-          </div>
-
-          <div class="cap-item">
-            <button class="cap-trigger" aria-expanded="false">
-              <span class="cap-num">07</span>
-              <span>
-                <span class="cap-name">Intelligent Asset Management &amp; Industrial Transformation</span>
-                <span class="cap-sub">Enable asset-centric operations and industrial transformation through connected enterprise platforms.</span>
-              </span>
-              <span class="cap-icon" aria-hidden="true"></span>
-            </button>
-            <div class="cap-panel">
-              <ul>
-                <li>Enterprise asset management — IBM Maximo Application Suite.</li>
-                <li>Asset monitoring, predictive maintenance and industrial IoT solutions.</li>
-                <li>Industrial vision analytics and connected operational processes.</li>
-                <li>Environmental, health and safety workflows and sustainability management — IBM Envizi.</li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="cap-item">
-            <button class="cap-trigger" aria-expanded="false">
-              <span class="cap-num">08</span>
-              <span>
-                <span class="cap-name">Enterprise Resilience &amp; Governance</span>
-                <span class="cap-sub">Enhance visibility, reliability and governance across enterprise technology and business operations.</span>
-              </span>
-              <span class="cap-icon" aria-hidden="true"></span>
-            </button>
-            <div class="cap-panel">
-              <ul>
-                <li>Application and infrastructure observability, monitoring and performance management — Dynatrace.</li>
-                <li>Governance, risk and compliance platforms — MetricStream.</li>
-                <li>Platform implementation, integration and ongoing optimisation.</li>
-              </ul>
-            </div>
-          </div>
+          </aside>
         </div>
       </div>
     </section>
 
-    <!-- Industries -->
-    <section id="industries">
-      <div class="container">
+    <!-- CHAPTER 03: LAYERED INDUSTRY CINEMA INDEX -->
+    <section class="section">
+      <div class="container reveal">
         <div class="section-head">
           <h2 class="section-title">Industry Understanding.<br />Technology Expertise.</h2>
-          <p class="section-intro">
-            Combining specialist technology capabilities with industry knowledge and delivery experience to address sector-specific business and transformation requirements.
-          </p>
+          <div>
+            <p class="section-intro">
+              Combining specialist technology capabilities with industry knowledge and delivery experience to address sector-specific business and transformation requirements.
+            </p>
+            <p style="margin: 20px 0 0;"><a href="./industries.html" class="link-line">Explore Our Industries</a></p>
+          </div>
         </div>
 
-        <div class="industries-split">
-          <div class="industry-list" role="tablist" aria-label="Industries">
-            <button class="industry-btn active" role="tab" aria-selected="true" data-ind="bfsi">
-              <span>Banking, Financial Services &amp; Insurance</span>
-              <span class="idx">01</span>
+        <div class="industry-cinema">
+          <div class="ind-index-list" role="tablist" aria-label="Industries">
+            <button class="ind-index-btn active" role="tab" aria-selected="true" data-ind="bfsi">
+              <span>Banking, Financial Services &amp; Insurance</span><span class="num">01</span>
             </button>
-            <button class="industry-btn" role="tab" aria-selected="false" data-ind="capital">
-              <span>Capital Markets</span>
-              <span class="idx">02</span>
+            <button class="ind-index-btn" role="tab" aria-selected="false" data-ind="capital">
+              <span>Capital Markets</span><span class="num">02</span>
             </button>
-            <button class="industry-btn" role="tab" aria-selected="false" data-ind="telecom">
-              <span>Telecommunications</span>
-              <span class="idx">03</span>
+            <button class="ind-index-btn" role="tab" aria-selected="false" data-ind="telecom">
+              <span>Telecommunications</span><span class="num">03</span>
             </button>
-            <button class="industry-btn" role="tab" aria-selected="false" data-ind="mfg">
-              <span>Manufacturing &amp; Industrial</span>
-              <span class="idx">04</span>
+            <button class="ind-index-btn" role="tab" aria-selected="false" data-ind="mfg">
+              <span>Manufacturing &amp; Industrial</span><span class="num">04</span>
             </button>
-            <button class="industry-btn" role="tab" aria-selected="false" data-ind="retail">
-              <span>Retail &amp; Digital Commerce</span>
-              <span class="idx">05</span>
+            <button class="ind-index-btn" role="tab" aria-selected="false" data-ind="retail">
+              <span>Retail &amp; Digital Commerce</span><span class="num">05</span>
             </button>
-            <button class="industry-btn" role="tab" aria-selected="false" data-ind="logistics">
-              <span>Trading, Distribution &amp; Logistics</span>
-              <span class="idx">06</span>
+            <button class="ind-index-btn" role="tab" aria-selected="false" data-ind="logistics">
+              <span>Trading, Distribution &amp; Logistics</span><span class="num">06</span>
             </button>
           </div>
 
-          <div class="industry-detail" id="industryDetail" role="tabpanel">
-            <div>
+          <div class="ind-stage-wrap" role="tabpanel" aria-live="polite">
+            <div class="ind-stage-media">
+              <img id="indStageImg" src="../assets/a-hero-architecture.jpg" alt="Architectural visual illustrating ASCEN-T sector focus" />
+            </div>
+            <div class="ind-stage-body">
               <h3 id="indTitle">Banking, Financial Services &amp; Insurance</h3>
               <p class="lead" id="indLead">Connected, intelligent and resilient financial services.</p>
               <ul id="indList">
@@ -1175,92 +304,62 @@
                 <li>Real-time data streaming, change data capture and governed data foundations.</li>
                 <li>Financial services application observability.</li>
               </ul>
-            </div>
-            <div>
-              <a href="#contact" class="link-underline">Discuss sector requirements</a>
+              <a href="./industries.html" class="link-line">View sector overview</a>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Why ASCEN-T -->
-    <section class="tinted">
-      <div class="container">
-        <div class="section-head">
-          <h2 class="section-title">Why ASCEN-T</h2>
-          <p class="section-intro">
-            Built around three decades of regional leadership, commercial integrity and a curated ecosystem model designed around each engagement.
-          </p>
-        </div>
-
-        <div class="why-grid">
-          <div class="why-item">
-            <h3>Experience &amp; Regional Understanding</h3>
-            <p>Deep technology industry experience combined with an understanding of Middle Eastern markets, enterprise requirements and regional business ecosystems.</p>
-          </div>
-          <div class="why-item">
-            <h3>Curated Specialist Ecosystem</h3>
-            <p>Access to established technology and engineering partners with complementary capabilities, domain knowledge and delivery experience.</p>
-          </div>
-          <div class="why-item">
-            <h3>Vendor Independence</h3>
-            <p>Technology and capability alignment driven by business requirements rather than allegiance to a particular vendor.</p>
-          </div>
-          <div class="why-item">
-            <h3>Flexible &amp; Collaborative Engagement</h3>
-            <p>Engagement approaches designed around the requirements of each opportunity, complementing existing customer and partner capabilities.</p>
-          </div>
-          <div class="why-item">
-            <h3>Long-Term Value Creation</h3>
-            <p>Relationships founded on commercial integrity, mutual trust, accountability and shared success.</p>
+    <!-- WHY ASCEN-T -->
+    <section class="section vapor">
+      <div class="container reveal">
+        <div class="editorial-split">
+          <figure class="media-plate" style="margin: 0;">
+            <img src="../assets/a-ecosystem-detail.jpg" alt="Layered translucent glass planes and dark teal architectural fins" loading="lazy" />
+            <figcaption>Curated specialist expertise aligned around each opportunity.</figcaption>
+          </figure>
+          <div>
+            <h2 class="section-title" style="margin-bottom: 24px;">Why ASCEN-T</h2>
+            <div class="why-list">
+              <div class="why-row"><h3>Experience &amp; Regional Understanding</h3><p>Deep technology industry experience combined with an understanding of Middle Eastern markets, enterprise requirements and regional business ecosystems.</p></div>
+              <div class="why-row"><h3>Curated Specialist Ecosystem</h3><p>Access to established technology and engineering partners with complementary capabilities, domain knowledge and delivery experience.</p></div>
+              <div class="why-row"><h3>Vendor Independence</h3><p>Technology and capability alignment driven by business requirements rather than allegiance to a particular vendor.</p></div>
+              <div class="why-row"><h3>Flexible &amp; Collaborative Engagement</h3><p>Engagement approaches designed around the requirements of each opportunity, complementing existing customer and partner capabilities.</p></div>
+              <div class="why-row"><h3>Long-Term Value Creation</h3><p>Relationships founded on commercial integrity, mutual trust, accountability and shared success.</p></div>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Scalable architecture note for 2-year evolution -->
-    <section>
-      <div class="container">
+    <!-- FUTURE READINESS -->
+    <section class="section">
+      <div class="container reveal">
         <div class="section-head" style="margin-bottom: 16px;">
-          <h2 class="section-title">Built to Grow With ASCEN-T</h2>
+          <h2 class="section-title">Prepared to Grow</h2>
           <p class="section-intro">
-            The editorial system is structured so new sections can be introduced seamlessly over the next 24 months without redesigning the brand or breaking visual consistency.
+            Designed so partnership announcements, executive articles, industry-specific offerings and approved case studies plug cleanly into the system over the next 24 months.
           </p>
         </div>
-
-        <div class="evolution-grid">
-          <div class="evo-slot">
-            <h4>Partnership Announcements</h4>
-            <p>Clean announcement layout ready for approved regional ecosystem milestones.</p>
-          </div>
-          <div class="evo-slot">
-            <h4>Articles &amp; Perspectives</h4>
-            <p>Long-form reading template tailored to Newsreader serif typography.</p>
-          </div>
-          <div class="evo-slot">
-            <h4>Industry-Specific Offerings</h4>
-            <p>Dedicated deep-dive pages extending directly from each industry vertical.</p>
-          </div>
-          <div class="evo-slot">
-            <h4>Case Studies</h4>
-            <p>Structured brief-to-outcome format when client-approved references are ready.</p>
-          </div>
+        <div class="evo-grid">
+          <div class="evo-slot"><h4>Partnership Announcements</h4><p>Structured editorial slots ready for approved ecosystem milestones.</p></div>
+          <div class="evo-slot"><h4>Articles &amp; Perspectives</h4><p>Long-form reading rhythm tailored to serif editorial typography.</p></div>
+          <div class="evo-slot"><h4>Industry Offerings</h4><p>Dedicated solution pages branching naturally from each vertical.</p></div>
+          <div class="evo-slot"><h4>Case Studies</h4><p>Outcome-led templates ready once client references are approved.</p></div>
         </div>
       </div>
     </section>
 
-    <!-- Closing CTA -->
-    <section id="contact" class="cta-band">
+    <!-- CLOSING PORTAL -->
+    <section class="cta-band">
       <div class="container cta-inner">
         <div>
           <h2>Creating Value Through Collaboration.</h2>
-          <p>
-            Whether you are a regional systems integrator, an enterprise exploring transformation, or a technology company seeking to expand your regional presence, we welcome the opportunity to engage.
-          </p>
+          <p>Whether you are a regional systems integrator, an enterprise exploring transformation, or a technology company seeking to expand your regional presence, we welcome the opportunity to engage.</p>
         </div>
         <div class="cta-contact">
-          <a href="mailto:savio@ascen-t.com" class="btn-light">Connect with ASCEN-T</a>
+          <a href="./contact.html" class="btn-light">Connect with ASCEN-T</a>
           <div class="cta-meta">
             United Arab Emirates<br />
             <a href="mailto:savio@ascen-t.com">savio@ascen-t.com</a> &nbsp;|&nbsp;
@@ -1273,129 +372,30 @@
 
   <footer>
     <div class="container footer-inner">
-      <div>ASCEN-T &nbsp;|&nbsp; Consult &bull; Build &bull; Transform &nbsp;|&nbsp; &copy; 2026 ASCEN-T. All rights reserved.</div>
+      <div class="footer-brand">
+        <strong>ASCEN-T</strong>
+        Consult &bull; Build &bull; Transform<br />
+        United Arab Emirates &nbsp;|&nbsp; <a href="mailto:savio@ascen-t.com">savio@ascen-t.com</a> &nbsp;|&nbsp; <a href="tel:+971564228607">+971 56 422 8607</a><br />
+        &copy; 2026 ASCEN-T. All rights reserved.
+      </div>
       <div class="footer-links">
-        <a href="#home">Home</a>
-        <a href="#about">About Us</a>
-        <a href="#capabilities">Capabilities</a>
-        <a href="#industries">Industries</a>
-        <a href="#contact">Contact</a>
+        <a href="./index.html">Home</a>
+        <a href="./about.html">About Us</a>
+        <a href="./capabilities.html">Capabilities</a>
+        <a href="./industries.html">Industries</a>
+        <a href="./contact.html">Contact</a>
+        <a href="./privacy.html">Privacy Policy</a>
       </div>
     </div>
   </footer>
 
-  <!-- Discreet Concept Switcher -->
-  <div class="concept-switcher" aria-label="Switch concept">
-    <a href="/">Overview</a>
-    <a href="/concept-a" class="current">Concept A</a>
-    <a href="/concept-b">Concept B</a>
+  <div class="concept-switcher" aria-label="Design study switcher">
+    <a href="../index.html">Overview</a>
+    <a href="./index.html" class="current">Concept A</a>
+    <a href="../concept-b/index.html">Concept B</a>
   </div>
 
-  <script>
-    // Mobile menu
-    const toggle = document.getElementById('mobileToggle');
-    const menu = document.getElementById('mobileMenu');
-    toggle.addEventListener('click', () => {
-      const isOpen = menu.classList.toggle('open');
-      toggle.setAttribute('aria-expanded', String(isOpen));
-    });
-    menu.querySelectorAll('a').forEach(link => {
-      link.addEventListener('click', () => {
-        menu.classList.remove('open');
-        toggle.setAttribute('aria-expanded', 'false');
-      });
-    });
-
-    // Capabilities accordion
-    document.querySelectorAll('.cap-trigger').forEach(btn => {
-      btn.addEventListener('click', () => {
-        const item = btn.closest('.cap-item');
-        const wasOpen = item.classList.contains('open');
-        item.classList.toggle('open', !wasOpen);
-        btn.setAttribute('aria-expanded', String(!wasOpen));
-      });
-    });
-
-    // Industries directory data (exact Content Master v1.0)
-    const industries = {
-      bfsi: {
-        title: 'Banking, Financial Services & Insurance',
-        lead: 'Connected, intelligent and resilient financial services.',
-        items: [
-          'Banking API and integration modernisation.',
-          'Digital lending, loan servicing and financial services CRM.',
-          'Insurance new-business workflow integration and payment connectivity.',
-          'Real-time data streaming, change data capture and governed data foundations.',
-          'Financial services application observability.'
-        ]
-      },
-      capital: {
-        title: 'Capital Markets',
-        lead: 'Mission-critical platforms and market infrastructure modernisation.',
-        items: [
-          'Securities depository application engineering.',
-          'Investment reporting platform optimisation.',
-          'Real-time trading operations monitoring and event-streaming platforms.'
-        ]
-      },
-      telecom: {
-        title: 'Telecommunications',
-        lead: 'Connected platforms and integrated business and operational systems.',
-        items: [
-          'BSS/OSS integration.',
-          'Customer and service lifecycle systems integration, including billing, order activation and CRM connectivity.',
-          'Enterprise integration modernisation and connected logistics processes.'
-        ]
-      },
-      mfg: {
-        title: 'Manufacturing & Industrial',
-        lead: 'Modern enterprise applications and connected industrial operations.',
-        items: [
-          'Manufacturing ERP implementations, multinational rollouts and process harmonisation.',
-          'Supplier connectivity and EDI integration.',
-          'ERP–MES integration and manufacturing systems connectivity.',
-          'Automotive enterprise integration platform implementation.'
-        ]
-      },
-      retail: {
-        title: 'Retail & Digital Commerce',
-        lead: 'Connected commerce and seamless customer experiences.',
-        items: [
-          'Omnichannel retail commerce and enterprise commerce implementation.',
-          'Order orchestration, inventory visibility, fulfilment and returns.',
-          'Commerce payment verification integration.',
-          'Multi-brand commerce and personalised shopping experiences.'
-        ]
-      },
-      logistics: {
-        title: 'Trading, Distribution & Logistics',
-        lead: 'Integrated business operations and connected supply chains.',
-        items: [
-          'Enterprise application rollouts and support for logistics operations.',
-          'Multi-country B2B distributor commerce and ERP pricing integration.',
-          'Supplier, spare-parts and reverse logistics systems integration.'
-        ]
-      }
-    };
-
-    const indTitle = document.getElementById('indTitle');
-    const indLead = document.getElementById('indLead');
-    const indList = document.getElementById('indList');
-
-    document.querySelectorAll('.industry-btn').forEach(btn => {
-      btn.addEventListener('click', () => {
-        document.querySelectorAll('.industry-btn').forEach(b => {
-          b.classList.remove('active');
-          b.setAttribute('aria-selected', 'false');
-        });
-        btn.classList.add('active');
-        btn.setAttribute('aria-selected', 'true');
-        const data = industries[btn.dataset.ind];
-        indTitle.textContent = data.title;
-        indLead.textContent = data.lead;
-        indList.innerHTML = data.items.map(i => `<li>${i}</li>`).join('');
-      });
-    });
-  </script>
+  <script src="./scene.js" defer></script>
+  <script src="./app.js" defer></script>
 </body>
 </html>

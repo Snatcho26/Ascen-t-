@@ -1,0 +1,194 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Industries — ASCEN-T</title>
+  <meta name="description" content="Explore the six industry verticals served by ASCEN-T across the Middle East." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <div class="progress-rail" id="progressRail" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="./index.html" class="brand" aria-label="ASCEN-T Home">
+        <img src="../assets/ascen-t-logo.jpg" alt="ASCEN-T" />
+      </a>
+      <div class="nav-right">
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="./index.html">Home</a>
+          <a href="./about.html">About Us</a>
+          <a href="./capabilities.html">Capabilities</a>
+          <a href="./industries.html" class="active">Industries</a>
+          <a href="./contact.html">Contact</a>
+        </nav>
+        <button class="index-trigger" id="indexTrigger" aria-expanded="false" aria-controls="indexOverlay">
+          <span>INDEX</span>
+          <span class="bars" aria-hidden="true"><i></i><i></i></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Full-Screen Architectural Index Overlay -->
+  <div class="index-overlay" id="indexOverlay" aria-hidden="true" role="dialog" aria-label="Site navigation index">
+    <div class="container">
+      <div class="overlay-head">
+        <strong style="font-family: var(--display); letter-spacing: 0.08em; font-size: 0.9rem;">ASCEN-T &mdash; INDEX</strong>
+        <button class="overlay-close" id="overlayClose">CLOSE &times;</button>
+      </div>
+      <div class="overlay-grid">
+        <nav class="overlay-nav" aria-label="Full-screen navigation">
+          <a href="./index.html"><span class="num">01</span>Home</a>
+          <a href="./about.html"><span class="num">02</span>About Us</a>
+          <a href="./capabilities.html"><span class="num">03</span>Capabilities</a>
+          <a href="./industries.html"><span class="num">04</span>Industries</a>
+          <a href="./contact.html"><span class="num">05</span>Contact</a>
+        </nav>
+        <div class="overlay-meta">
+          <div><strong>Location</strong>United Arab Emirates</div>
+          <div><strong>Enquiries</strong><a href="mailto:savio@ascen-t.com" style="text-decoration: underline;">savio@ascen-t.com</a></div>
+          <div><strong>Telephone</strong><a href="tel:+971564228607">+971 56 422 8607</a></div>
+          <div style="padding-top: 12px; border-top: 1px solid rgba(255,255,255,0.16); font-size: 0.84rem;">
+            Connecting Global Expertise. Enabling Regional Transformation.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="flagship-banner">
+      <div class="container flagship-banner-grid">
+        <div>
+          <span class="flagship-tag">Industries</span>
+          <h1>Deep domain alignment across six sectors.</h1>
+        </div>
+        <p>We align specialist technology expertise with industry-specific requirements, drawing on documented delivery experience across our ecosystem.</p>
+      </div>
+    </section>
+
+    <section class="section mist">
+      <div class="container">
+        <div class="horizon-frame reveal">
+          <img src="../assets/b-industries-horizon.jpg" alt="Minimalist aerial view of geometric glass towers in soft morning light" loading="lazy" />
+        </div>
+
+        <div class="sector-matrix reveal">
+          <article class="sector-card">
+            <span class="idx">01</span>
+            <h2>Banking, Financial Services &amp; Insurance</h2>
+            <p class="lead">Enable connected financial services, modernise integration and data foundations, and enhance customer engagement.</p>
+            <ul>
+              <li>Banking API and integration modernisation.</li>
+              <li>Digital lending, loan servicing and financial services CRM.</li>
+              <li>Insurance new-business workflow integration and payment connectivity.</li>
+              <li>Real-time data streaming, change data capture and governed data foundations.</li>
+              <li>Financial services application observability.</li>
+            </ul>
+          </article>
+
+          <article class="sector-card">
+            <span class="idx">02</span>
+            <h2>Capital Markets</h2>
+            <p class="lead">Enable engineering and modernisation of specialised market infrastructure and investment platforms.</p>
+            <ul>
+              <li>Securities depository application engineering.</li>
+              <li>Investment reporting platform optimisation.</li>
+              <li>Real-time trading operations monitoring and event-streaming platforms.</li>
+            </ul>
+          </article>
+
+          <article class="sector-card">
+            <span class="idx">03</span>
+            <h2>Telecommunications</h2>
+            <p class="lead">Connect enterprise, customer and operational systems to support service delivery and modernisation.</p>
+            <ul>
+              <li>BSS/OSS integration.</li>
+              <li>Customer and service lifecycle systems integration, including billing, order activation and CRM connectivity.</li>
+              <li>Enterprise integration modernisation and connected logistics processes.</li>
+            </ul>
+          </article>
+
+          <article class="sector-card">
+            <span class="idx">04</span>
+            <h2>Manufacturing &amp; Industrial</h2>
+            <p class="lead">Enable modern enterprise applications and connected manufacturing operations.</p>
+            <ul>
+              <li>Manufacturing ERP implementations, multinational rollouts and process harmonisation.</li>
+              <li>Supplier connectivity and EDI integration.</li>
+              <li>ERP–MES integration and manufacturing systems connectivity.</li>
+              <li>Automotive enterprise integration platform implementation.</li>
+            </ul>
+          </article>
+
+          <article class="sector-card">
+            <span class="idx">05</span>
+            <h2>Retail &amp; Digital Commerce</h2>
+            <p class="lead">Connect commerce channels, customer experiences and order fulfilment processes.</p>
+            <ul>
+              <li>Omnichannel retail commerce and enterprise commerce implementation.</li>
+              <li>Order orchestration, inventory visibility, fulfilment and returns.</li>
+              <li>Commerce payment verification integration.</li>
+              <li>Multi-brand commerce and personalised shopping experiences.</li>
+            </ul>
+          </article>
+
+          <article class="sector-card">
+            <span class="idx">06</span>
+            <h2>Trading, Distribution &amp; Logistics</h2>
+            <p class="lead">Enable integrated enterprise operations, connected distribution networks and B2B commerce.</p>
+            <ul>
+              <li>Enterprise application rollouts and support for logistics operations.</li>
+              <li>Multi-country B2B distributor commerce and ERP pricing integration.</li>
+              <li>Supplier, spare-parts and reverse logistics systems integration.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-monolith">
+      <div class="container cta-grid">
+        <div>
+          <h2>Connect with ASCEN-T</h2>
+          <p>Discuss sector-specific transformation requirements or regional ecosystem collaboration.</p>
+        </div>
+        <div><a href="./contact.html" class="btn-white">Start a Conversation</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-bar">
+      <div>
+        <strong>ASCEN-T</strong>
+        Consult &bull; Build &bull; Transform &nbsp;|&nbsp; United Arab Emirates &nbsp;|&nbsp; <a href="mailto:savio@ascen-t.com">savio@ascen-t.com</a> &nbsp;|&nbsp; <a href="tel:+971564228607">+971 56 422 8607</a><br />
+        &copy; 2026 ASCEN-T. All rights reserved.
+      </div>
+      <div class="footer-nav">
+        <a href="./index.html">Home</a>
+        <a href="./about.html">About Us</a>
+        <a href="./capabilities.html">Capabilities</a>
+        <a href="./industries.html">Industries</a>
+        <a href="./contact.html">Contact</a>
+        <a href="./privacy.html">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="concept-switcher" aria-label="Design study switcher">
+    <a href="../index.html">Overview</a>
+    <a href="../concept-a/index.html">Concept A</a>
+    <a href="./index.html" class="current">Concept B</a>
+  </div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
+

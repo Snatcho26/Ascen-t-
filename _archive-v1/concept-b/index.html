@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ASCEN-T — Connecting Global Expertise. Enabling Regional Transformation.</title>
+  <meta name="description" content="ASCEN-T is a UAE-based, vendor-agnostic technology advisory and ecosystem enablement firm working with regional systems integrators, enterprises and technology companies across the Middle East." />
+  <meta property="og:title" content="ASCEN-T — Technology Advisory & Ecosystem Enablement" />
+  <meta property="og:description" content="Connecting Global Expertise. Enabling Regional Transformation. Consult • Build • Transform." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <div class="progress-rail" id="progressRail" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="./index.html" class="brand" aria-label="ASCEN-T Home">
+        <img src="../assets/ascen-t-logo.jpg" alt="ASCEN-T" />
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="./index.html" class="active">Home</a>
+        <a href="./about.html">About Us</a>
+        <a href="./capabilities.html">Capabilities</a>
+        <a href="./industries.html">Industries</a>
+        <a href="./contact.html" class="cta">Contact</a>
+      </nav>
+      <button class="mobile-btn" id="mobileBtn" aria-expanded="false" aria-controls="mobileDrawer">Menu</button>
+    </div>
+    <nav class="mobile-drawer" id="mobileDrawer" aria-label="Mobile navigation">
+      <a href="./index.html" class="active">Home</a>
+      <a href="./about.html">About Us</a>
+      <a href="./capabilities.html">Capabilities</a>
+      <a href="./industries.html">Industries</a>
+      <a href="./contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Flagship Split Hero -->
+    <section class="hero">
+      <div class="container hero-layout">
+        <div class="hero-left">
+          <div class="mode-switch" role="tablist" aria-label="Engagement model">
+            <button class="mode-pill active" role="tab" aria-selected="true" data-mode="consult">
+              <span class="mode-swatch" style="background: var(--gold);"></span>Consult
+            </button>
+            <button class="mode-pill" role="tab" aria-selected="false" data-mode="build">
+              <span class="mode-swatch" style="background: var(--green);"></span>Build
+            </button>
+            <button class="mode-pill" role="tab" aria-selected="false" data-mode="transform">
+              <span class="mode-swatch" style="background: var(--deep-teal);"></span>Transform
+            </button>
+          </div>
+
+          <h1>Connecting Global Expertise. Enabling Regional Transformation.</h1>
+          <p class="hero-desc">
+            A collaborative technology ecosystem bringing together specialist capabilities, industry knowledge and regional market understanding to address complex enterprise requirements across the Middle East.
+          </p>
+          <div class="hero-actions">
+            <a href="./capabilities.html" class="btn-ink">Explore Our Capabilities</a>
+            <a href="./about.html" class="btn-ghost">About ASCEN-T</a>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="hero-render-wrap" id="heroRenderWrap">
+            <img src="../assets/b-hero-prism.jpg" alt="Architectural sculptural monoliths of white limestone, crystal glass, and deep ink-teal planes representing ASCEN-T" />
+            <div class="hero-render-overlay">
+              <div class="datum-chip" id="modeChip">Phase 01 · Strategic Alignment</div>
+            </div>
+          </div>
+
+          <div class="mode-readout" id="modeReadout" aria-live="polite">
+            <h2 id="modeTitle">Consult</h2>
+            <p id="modeText">Understand business requirements, evaluate technology choices and align the right specialist expertise.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Positioning -->
+    <section class="section">
+      <div class="container reveal">
+        <div class="split-2">
+          <h2 class="section-heading">Technology Expertise.<br />Collaborative Approach.</h2>
+          <div class="copy-stack">
+            <p>
+              ASCEN-T is a UAE-based, vendor-agnostic technology advisory and ecosystem enablement firm working with regional systems integrators, enterprises and technology companies across the Middle East.
+            </p>
+            <p>
+              Through a curated ecosystem of established technology and engineering partners, we bring together complementary capabilities, industry experience and regional market understanding to address complex business and technology requirements.
+            </p>
+            <p style="margin-top: 24px;">
+              <a href="./about.html" class="btn-ghost">Discover ASCEN-T</a>
+            </p>
+          </div>
+        </div>
+
+        <div class="tri-strip">
+          <div class="tri-cell">
+            <div class="tri-bar" style="background: var(--gold);"></div>
+            <h3>Consult</h3>
+            <p>Understand business requirements, evaluate technology choices and align the right specialist expertise.</p>
+          </div>
+          <div class="tri-cell">
+            <div class="tri-bar" style="background: var(--green);"></div>
+            <h3>Build</h3>
+            <p>Bring together complementary technology and engineering capabilities to design, develop and deliver enterprise solutions.</p>
+          </div>
+          <div class="tri-cell">
+            <div class="tri-bar" style="background: var(--deep-teal);"></div>
+            <h3>Transform</h3>
+            <p>Enable organisations to modernise their technology landscape, improve operational effectiveness and create sustainable business value.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Capability Studio -->
+    <section class="section mist">
+      <div class="container reveal">
+        <div class="cap-header">
+          <h2 class="section-heading">Our Technology Capabilities</h2>
+          <div class="cap-tabs" role="tablist" aria-label="Capability groups">
+            <button class="cap-tab active" role="tab" aria-selected="true" data-cap="foundations">Technology Foundations</button>
+            <button class="cap-tab" role="tab" aria-selected="false" data-cap="transformation">Business Transformation</button>
+            <button class="cap-tab" role="tab" aria-selected="false" data-cap="excellence">Operational Excellence</button>
+          </div>
+        </div>
+
+        <div class="cap-workspace" role="tabpanel">
+          <div class="cap-summary">
+            <div>
+              <div class="cap-accent-line" id="capAccent" style="background: var(--gold);"></div>
+              <h3 id="capGroupTitle">Technology Foundations</h3>
+              <p id="capGroupDesc">Building connected, scalable and modern enterprise technology landscapes.</p>
+            </div>
+            <a href="./capabilities.html" class="btn-outline-light" style="align-self: flex-start;">View All Capabilities</a>
+          </div>
+          <div class="cap-rows" id="capRows"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Industry Matrix -->
+    <section class="section">
+      <div class="container reveal">
+        <div class="split-2">
+          <h2 class="section-heading">Industry Understanding.<br />Technology Expertise.</h2>
+          <div class="copy-stack">
+            <p>
+              Combining specialist technology capabilities with industry knowledge and delivery experience to address sector-specific business and transformation requirements.
+            </p>
+            <p><a href="./industries.html" class="btn-ghost">Explore Our Industries</a></p>
+          </div>
+        </div>
+
+        <div class="ind-grid" role="tablist" aria-label="Industries">
+          <button class="ind-tile active" role="tab" aria-selected="true" data-ind="bfsi">
+            <span class="num">01</span>
+            <strong>Banking, Financial Services &amp; Insurance</strong>
+          </button>
+          <button class="ind-tile" role="tab" aria-selected="false" data-ind="capital">
+            <span class="num">02</span>
+            <strong>Capital Markets</strong>
+          </button>
+          <button class="ind-tile" role="tab" aria-selected="false" data-ind="telecom">
+            <span class="num">03</span>
+            <strong>Telecommunications</strong>
+          </button>
+          <button class="ind-tile" role="tab" aria-selected="false" data-ind="mfg">
+            <span class="num">04</span>
+            <strong>Manufacturing &amp; Industrial</strong>
+          </button>
+          <button class="ind-tile" role="tab" aria-selected="false" data-ind="retail">
+            <span class="num">05</span>
+            <strong>Retail &amp; Digital Commerce</strong>
+          </button>
+          <button class="ind-tile" role="tab" aria-selected="false" data-ind="logistics">
+            <span class="num">06</span>
+            <strong>Trading, Distribution &amp; Logistics</strong>
+          </button>
+        </div>
+
+        <div class="ind-stage" role="tabpanel" aria-live="polite">
+          <div>
+            <h3 id="indTitle">Banking, Financial Services &amp; Insurance</h3>
+            <p id="indLead">Connected, intelligent and resilient financial services.</p>
+            <a href="./industries.html" class="btn-ink">View Sector Overview</a>
+          </div>
+          <ul id="indItems"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why ASCEN-T — Sticky Monolith -->
+    <section class="why-section">
+      <div class="container why-split">
+        <div class="why-left">
+          <div class="why-sticky">
+            <h2>Why ASCEN-T</h2>
+            <p>Independent advisory grounded in regional experience, specialist capability alignment and commercial integrity.</p>
+          </div>
+        </div>
+        <div class="why-right">
+          <div class="why-row reveal">
+            <span class="why-marker">01</span>
+            <div>
+              <h3>Experience &amp; Regional Understanding</h3>
+              <p>Deep technology industry experience combined with an understanding of Middle Eastern markets, enterprise requirements and regional business ecosystems.</p>
+            </div>
+          </div>
+          <div class="why-row reveal">
+            <span class="why-marker">02</span>
+            <div>
+              <h3>Curated Specialist Ecosystem</h3>
+              <p>Access to established technology and engineering partners with complementary capabilities, domain knowledge and delivery experience.</p>
+            </div>
+          </div>
+          <div class="why-row reveal">
+            <span class="why-marker">03</span>
+            <div>
+              <h3>Vendor Independence</h3>
+              <p>Technology and capability alignment driven by business requirements rather than allegiance to a particular vendor.</p>
+            </div>
+          </div>
+          <div class="why-row reveal">
+            <span class="why-marker">04</span>
+            <div>
+              <h3>Flexible &amp; Collaborative Engagement</h3>
+              <p>Engagement approaches designed around the requirements of each opportunity, complementing existing customer and partner capabilities.</p>
+            </div>
+          </div>
+          <div class="why-row reveal">
+            <span class="why-marker">05</span>
+            <div>
+              <h3>Long-Term Value Creation</h3>
+              <p>Relationships founded on commercial integrity, mutual trust, accountability and shared success.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scalable Expansion Blueprint -->
+    <section class="section mist">
+      <div class="container reveal">
+        <h2 class="section-heading">Designed for What Comes Next</h2>
+        <p style="margin: 12px 0 0; color: var(--ink-muted); max-width: 680px;">
+          A modular design architecture ready to accommodate new sections cleanly over the next 24 months without compromising visual consistency or performance.
+        </p>
+        <div class="scale-track">
+          <div class="scale-cell">
+            <div class="scale-bar" style="background: var(--gold);"></div>
+            <h4>Partnership Announcements</h4>
+            <p>Dedicated structured layouts ready for approved ecosystem milestones.</p>
+          </div>
+          <div class="scale-cell">
+            <div class="scale-bar" style="background: var(--green);"></div>
+            <h4>Articles &amp; Perspectives</h4>
+            <p>Executive editorial templates built around crisp sans-serif readability.</p>
+          </div>
+          <div class="scale-cell">
+            <div class="scale-bar" style="background: var(--deep-teal);"></div>
+            <h4>Industry Offerings</h4>
+            <p>Expandable solution briefs branching directly from each sector.</p>
+          </div>
+          <div class="scale-cell">
+            <div class="scale-bar"></div>
+            <h4>Case Studies</h4>
+            <p>Outcome-led reference templates ready once cleared for publication.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing CTA -->
+    <section class="cta-monolith">
+      <div class="container cta-grid">
+        <div>
+          <h2>Creating Value Through Collaboration.</h2>
+          <p>
+            Whether you are a regional systems integrator, an enterprise exploring transformation, or a technology company seeking to expand your regional presence, we welcome the opportunity to engage.
+          </p>
+        </div>
+        <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 16px;">
+          <a href="./contact.html" class="btn-white">Connect with ASCEN-T</a>
+          <div style="font-size: 0.9rem; color: rgba(255,255,255,0.78);">
+            United Arab Emirates &nbsp;|&nbsp; <a href="mailto:savio@ascen-t.com" style="text-decoration: underline;">savio@ascen-t.com</a> &nbsp;|&nbsp; <a href="tel:+971564228607">+971 56 422 8607</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-bar">
+      <div>
+        <strong>ASCEN-T</strong>
+        Consult &bull; Build &bull; Transform &nbsp;|&nbsp; United Arab Emirates &nbsp;|&nbsp; <a href="mailto:savio@ascen-t.com">savio@ascen-t.com</a> &nbsp;|&nbsp; <a href="tel:+971564228607">+971 56 422 8607</a><br />
+        &copy; 2026 ASCEN-T. All rights reserved.
+      </div>
+      <div class="footer-nav">
+        <a href="./index.html">Home</a>
+        <a href="./about.html">About Us</a>
+        <a href="./capabilities.html">Capabilities</a>
+        <a href="./industries.html">Industries</a>
+        <a href="./contact.html">Contact</a>
+        <a href="./privacy.html">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="concept-switcher" aria-label="Design study switcher">
+    <a href="../index.html">Overview</a>
+    <a href="../concept-a/index.html">Concept A</a>
+    <a href="./index.html" class="current">Concept B</a>
+  </div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

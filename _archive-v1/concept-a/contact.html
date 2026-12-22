@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — ASCEN-T</title>
+  <meta name="description" content="Connect with ASCEN-T in the United Arab Emirates for systems integrator collaboration, enterprise technology requirements and partnerships." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <div class="top-rule" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="./index.html" class="logo-link" aria-label="ASCEN-T Home">
+        <img src="../assets/ascen-t-logo.jpg" alt="ASCEN-T" />
+      </a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="./index.html">Home</a>
+        <a href="./about.html">About Us</a>
+        <a href="./capabilities.html">Capabilities</a>
+        <a href="./industries.html">Industries</a>
+        <a href="./contact.html" class="nav-cta active">Contact</a>
+      </nav>
+      <button class="mobile-toggle" id="mobileToggle" aria-expanded="false" aria-controls="mobileMenu">Menu</button>
+    </div>
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+      <a href="./index.html">Home</a>
+      <a href="./about.html">About Us</a>
+      <a href="./capabilities.html">Capabilities</a>
+      <a href="./industries.html">Industries</a>
+      <a href="./contact.html" class="active">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container page-hero-grid">
+        <div>
+          <div class="kicker"><span>Contact</span></div>
+          <h1>Meaningful business relationships begin with a conversation.</h1>
+        </div>
+        <p>
+          Whether you are a regional systems integrator looking to complement your capabilities, an enterprise exploring technology transformation, or a technology company seeking to expand your presence across the Middle East, we welcome the opportunity to engage.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-layout">
+        <div>
+          <div class="contact-meta-block">
+            <div class="contact-meta-item">
+              <h3>Location</h3>
+              <p>United Arab Emirates</p>
+            </div>
+            <div class="contact-meta-item">
+              <h3>Email</h3>
+              <a href="mailto:savio@ascen-t.com">savio@ascen-t.com</a>
+            </div>
+            <div class="contact-meta-item">
+              <h3>Telephone</h3>
+              <a href="tel:+971564228607">+971 56 422 8607</a>
+            </div>
+          </div>
+          <p style="margin-top: 32px; font-size: 0.92rem; color: var(--ink-muted);">
+            Connecting Global Expertise. Enabling Regional Transformation.
+          </p>
+        </div>
+
+        <div class="form-box">
+          <h2 class="section-title" style="font-size: 1.75rem; margin-bottom: 24px;">Get in Touch</h2>
+          <form id="enquiryForm" class="form-grid" novalidate>
+            <div class="form-row-2">
+              <div class="field">
+                <label for="name">Name</label>
+                <input id="name" name="name" type="text" autocomplete="name" placeholder="Full name" required />
+                <div class="field-error">Please enter your name.</div>
+              </div>
+              <div class="field">
+                <label for="organisation">Organisation</label>
+                <input id="organisation" name="organisation" type="text" autocomplete="organization" placeholder="Company name" required />
+                <div class="field-error">Please enter your organisation.</div>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="email">Business Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" placeholder="name@organisation.com" required />
+              <div class="field-error">Please enter a valid business email address.</div>
+            </div>
+
+            <div class="field">
+              <label for="enquiryType">Nature of Enquiry</label>
+              <select id="enquiryType" name="enquiryType" required>
+                <option value="">Select enquiry category</option>
+                <option value="Systems Integrator Collaboration">Systems Integrator Collaboration</option>
+                <option value="Enterprise Technology Requirements">Enterprise Technology Requirements</option>
+                <option value="Technology Partnerships">Technology Partnerships</option>
+                <option value="General Enquiries">General Enquiries</option>
+              </select>
+              <div class="field-error">Please select the nature of your enquiry.</div>
+            </div>
+
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" placeholder="How can we collaborate? Please avoid including confidential or sensitive data." required></textarea>
+              <div class="field-error">Please enter a short message (at least 10 characters).</div>
+            </div>
+
+            <p class="form-privacy">
+              By submitting this enquiry, you acknowledge our <a href="./privacy.html">Privacy Policy</a>. Enquiries are routed directly to ASCEN-T's corporate mailbox.
+            </p>
+
+            <div>
+              <button type="submit" class="btn-primary">Submit Enquiry</button>
+            </div>
+
+            <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>ASCEN-T</strong>
+        Consult &bull; Build &bull; Transform<br />
+        United Arab Emirates &nbsp;|&nbsp; <a href="mailto:savio@ascen-t.com">savio@ascen-t.com</a> &nbsp;|&nbsp; <a href="tel:+971564228607">+971 56 422 8607</a><br />
+        &copy; 2026 ASCEN-T. All rights reserved.
+      </div>
+      <div class="footer-links">
+        <a href="./index.html">Home</a>
+        <a href="./about.html">About Us</a>
+        <a href="./capabilities.html">Capabilities</a>
+        <a href="./industries.html">Industries</a>
+        <a href="./contact.html">Contact</a>
+        <a href="./privacy.html">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="concept-switcher" aria-label="Design study switcher">
+    <a href="../index.html">Overview</a>
+    <a href="./index.html" class="current">Concept A</a>
+    <a href="../concept-b/index.html">Concept B</a>
+  </div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ASCEN-T — Digital Experience Design Study</title>
+  <meta name="description" content="Client presentation showcasing two complete five-page website design concepts for ASCEN-T." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --white: #ffffff;
+      --mist: #f4f7f8;
+      --border: #d2dce0;
+      --ink: #0e2f38;
+      --ink-muted: #425c64;
+      --deep-teal: #17808c;
+      --green: #3e9e3a;
+      --amber: #c9780b;
+      --gold: #f0b323;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--white);
+      color: var(--ink);
+      font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.62;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .top-bar {
+      height: 4px;
+      background: linear-gradient(90deg, var(--ink) 0%, var(--ink) 66%, var(--deep-teal) 66%, var(--deep-teal) 82%, var(--green) 82%, var(--green) 92%, var(--amber) 92%);
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 0 32px;
+    }
+
+    header {
+      padding: 32px 0 26px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .brand img {
+      height: 42px;
+      width: auto;
+      mix-blend-mode: multiply;
+    }
+
+    .brand-sep {
+      width: 1px;
+      height: 26px;
+      background: var(--border);
+    }
+
+    .brand-sub {
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--ink-muted);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .meta-pill {
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+      border: 1px solid var(--border);
+      background: var(--mist);
+      padding: 7px 14px;
+    }
+
+    main {
+      padding: 64px 0 84px;
+    }
+
+    .hero-head {
+      max-width: 720px;
+      margin-bottom: 52px;
+    }
+
+    .hero-head .study-label {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--deep-teal);
+      margin-bottom: 12px;
+    }
+
+    .hero-head h1 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: clamp(2.1rem, 3.8vw, 3.1rem);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+      margin: 0 0 18px;
+      color: var(--ink);
+    }
+
+    .hero-head p {
+      margin: 0;
+      font-size: 1.06rem;
+      color: var(--ink-muted);
+    }
+
+    .directions {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 32px;
+    }
+
+    .card {
+      border: 1px solid var(--border);
+      background: var(--white);
+      display: flex;
+      flex-direction: column;
+      text-decoration: none;
+      color: inherit;
+      transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .card:hover,
+    .card:focus-visible {
+      border-color: var(--ink);
+      transform: translateY(-4px);
+      box-shadow: 0 22px 48px rgba(14, 47, 56, 0.09);
+      outline: none;
+    }
+
+    .thumb {
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      border-bottom: 1px solid var(--border);
+      background: var(--mist);
+      position: relative;
+    }
+
+    .thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .card:hover .thumb img {
+      transform: scale(1.04);
+    }
+
+    .thumb-badge {
+      position: absolute;
+      left: 18px;
+      bottom: 18px;
+      background: rgba(14, 47, 56, 0.92);
+      color: var(--white);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 7px 14px;
+      letter-spacing: 0.03em;
+    }
+
+    .card-body {
+      padding: 32px 32px 34px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .card-kicker {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--deep-teal);
+      margin-bottom: 10px;
+    }
+
+    .card-body h2 {
+      margin: 0 0 12px;
+      color: var(--ink);
+      line-height: 1.18;
+    }
+
+    .card-a h2 {
+      font-family: 'Newsreader', serif;
+      font-size: 1.85rem;
+      font-weight: 400;
+    }
+
+    .card-b h2 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.6rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .card-body p {
+      margin: 0 0 22px;
+      color: var(--ink-muted);
+      font-size: 0.95rem;
+    }
+
+    .features {
+      list-style: none;
+      margin: 0 0 28px;
+      padding: 0;
+      display: grid;
+      gap: 8px;
+      font-size: 0.88rem;
+      color: var(--ink);
+    }
+
+    .features li {
+      padding-left: 16px;
+      position: relative;
+    }
+
+    .features li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 9px;
+      width: 6px;
+      height: 2px;
+      background: var(--ink);
+    }
+
+    .card-actions {
+      margin-top: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+    }
+
+    .open-btn {
+      display: inline-block;
+      background: var(--ink);
+      color: var(--white);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.86rem;
+      font-weight: 600;
+      padding: 11px 22px;
+      transition: background 0.2s ease;
+    }
+
+    .card:hover .open-btn {
+      background: var(--deep-teal);
+    }
+
+    .page-count {
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+    }
+
+    .notes {
+      margin-top: 48px;
+      padding: 26px 30px;
+      background: var(--mist);
+      border-left: 3px solid var(--ink);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+      flex-wrap: wrap;
+      font-size: 0.92rem;
+      color: var(--ink-muted);
+    }
+
+    .notes strong { color: var(--ink); }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 26px 0;
+      font-size: 0.84rem;
+      color: var(--ink-muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 860px) {
+      .directions { grid-template-columns: 1fr; }
+      main { padding: 44px 0 64px; }
+    }
+
+    @media (max-width: 600px) {
+      .container { padding: 0 20px; }
+      .card-body { padding: 24px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="top-bar" aria-hidden="true"></div>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <img src="./assets/ascen-t-logo.jpg" alt="ASCEN-T" />
+        <div class="brand-sep" aria-hidden="true"></div>
+        <span class="brand-sub">Digital Experience Design Study</span>
+      </div>
+      <div class="meta-pill">Prepared for Savio Monteiro &middot; Baseline v1.0</div>
+    </header>
+
+    <main>
+      <div class="hero-head">
+        <div class="study-label">ASCEN-T &mdash; Design Study</div>
+        <h1>Two distinct directions for a credible regional presence.</h1>
+        <p>
+          Both concepts are fully interactive five-page experiences grounded in Ink Teal (<code>#0E2F38</code>) and White, aligned with ASCEN-T Content Master v1.0, and structured to accommodate future announcements, articles, industry offerings and case studies.
+        </p>
+      </div>
+
+      <section class="directions" aria-label="Design concepts">
+        <a href="./concept-a/index.html" class="card card-a">
+          <div class="thumb">
+            <img src="./assets/a-hero-architecture.jpg" alt="Concept A architectural editorial visual direction" />
+            <span class="thumb-badge">Concept A &middot; Editorial</span>
+          </div>
+          <div class="card-body">
+            <div class="card-kicker">Concept A &mdash; Premium Corporate Experience</div>
+            <h2>Editorial Advisory</h2>
+            <p>A calm, authoritative direction pairing Newsreader serif typography with IBM Plex Sans, hairline architectural rules and refined institutional imagery.</p>
+            <ul class="features">
+              <li>Full five-page experience: Home, About, Capabilities, Industries &amp; Contact</li>
+              <li>Split interactive Industries directory and expandable capability catalogue</li>
+              <li>Restrained editorial rhythm ideal for long-form insights and articles</li>
+            </ul>
+            <div class="card-actions">
+              <span class="open-btn">Explore Concept A</span>
+              <span class="page-count">5 pages + Privacy</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="./concept-b/index.html" class="card card-b">
+          <div class="thumb">
+            <img src="./assets/b-hero-prism.jpg" alt="Concept B flagship modernist architectural render" />
+            <span class="thumb-badge">Concept B &middot; Flagship</span>
+          </div>
+          <div class="card-body">
+            <div class="card-kicker">Concept B &mdash; Flagship Digital Experience</div>
+            <h2>Architectural Modernist</h2>
+            <p>A bold, precision-engineered brand experience featuring Plus Jakarta Sans, sculptural Ink Teal monoliths and tactile client-side exploration.</p>
+            <ul class="features">
+              <li>Full five-page experience with interactive engagement switcher</li>
+              <li>Tabbed Capability Studio and 3&times;2 Industry Intelligence Matrix</li>
+              <li>Modular architecture ready for multi-phase content growth</li>
+            </ul>
+            <div class="card-actions">
+              <span class="open-btn">Explore Concept B</span>
+              <span class="page-count">5 pages + Privacy</span>
+            </div>
+          </div>
+        </a>
+      </section>
+
+      <div class="notes">
+        <div><strong>How to review:</strong> Use the discreet switcher in the bottom-right corner inside either concept to move seamlessly between <strong>Overview</strong>, <strong>Concept A</strong> and <strong>Concept B</strong> on desktop or mobile.</div>
+        <div>Palette: <strong>#0E2F38</strong> &amp; <strong>#FFFFFF</strong></div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="footer-inner">
+        <span>ASCEN-T &mdash; United Arab Emirates</span>
+        <span>Presented by Snatcho Labs (SNATCHO LLP)</span>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
