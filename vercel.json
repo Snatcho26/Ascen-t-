@@ -1,4 +1,7 @@
 {
   "cleanUrls": true,
-  "trailingSlash": false
+  "redirects": [
+    { "source": "/concept-a", "destination": "/concept-a/", "permanent": false },
+    { "source": "/concept-b", "destination": "/concept-b/", "permanent": false }
+  ]
 }
